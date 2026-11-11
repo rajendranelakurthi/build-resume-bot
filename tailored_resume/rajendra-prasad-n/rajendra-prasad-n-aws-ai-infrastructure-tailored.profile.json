@@ -1,0 +1,254 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "full_name": "Rajendra Prasad N",
+  "headline": "Lead AWS Cloud & AI Infrastructure Engineer | Terraform GitOps, Security & SRE",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "page_title": "Rajendra Prasad N - AWS Cloud & AI Infrastructure Engineer",
+  "summary_html": "<strong>Lead AWS Cloud & AI Infrastructure Engineer with 10 years of production platform delivery, Terraform GitOps, security governance, and 24/7 SRE operations experience.</strong> Deep hands-on AWS depth across <strong>EC2, ECS/Fargate, EKS, Lambda, VPC, IAM, S3, CloudFront, RDS, Aurora, and CloudWatch</strong>, managing multi-region infrastructure through reusable Terraform modules, pull-request plan/apply workflows, and automated drift detection. Practical daily user of AI assistants (Claude) to draft, explain, and review Terraform changes and diagnostic scripts—paired with strict human plan verification, <strong>scoped IAM permission boundaries, session/audit logging, approval gates, and MCP/prompt-injection guardrails</strong>. Experienced enforcing encryption at rest/TLS in transit, tightening S3/IAM and WAF controls, remediating pentest and audit findings, administering relational/NoSQL databases, patching Linux fleets, and resolving production escalations across 24/7 on-call rotations.",
+  "achievements_title": "AWS Infrastructure, GitOps & AI Governance Highlights",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "certification_badges_image": "assets/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra Prasad N certification badges",
+  "skills": [
+    "AWS (EC2, ECS, EKS, VPC, IAM, S3, RDS)",
+    "Terraform GitOps & Drift Remediation",
+    "AI-in-the-Loop DevOps (Claude)",
+    "AI IAM Boundaries & Auditability",
+    "Amazon Bedrock & Vector DBs",
+    "WAF, KMS, TLS & Secrets Rotation",
+    "SOC 2 / Audit Readiness & VPC Flow Logs",
+    "CloudWatch, Prometheus & Grafana",
+    "Linux, Docker & Kubernetes",
+    "RDS, Aurora, PostgreSQL & MongoDB",
+    "Python, Bash, Go & Node.js Tracing",
+    "24/7 On-Call & Runbook Automation"
+  ],
+  "skill_sections": [
+    {
+      "title": "AWS Core & Multi-Tenant SaaS",
+      "content": "EC2, ECS/Fargate, EKS, Lambda, VPC, Subnets, Route Tables, PrivateLink, Transit Gateway, IAM, S3, CloudFront, RDS, Aurora, Route 53, ALB/NLB, multi-account landing zones"
+    },
+    {
+      "title": "Terraform & PR GitOps",
+      "content": "Reusable Terraform modules, remote S3 state & DynamoDB locking, PR plan/apply workflows (GitHub Actions, GitLab CI, CodeBuild), plan blast-radius verification, cross-region drift remediation"
+    },
+    {
+      "title": "AI Infrastructure & Agent Governance",
+      "content": "Daily AI-assisted Terraform/script review (Claude), scoped IAM roles & permission boundaries, Bedrock invocation logging, MCP server & credential isolation, prompt-injection & approval gates, Milvus & Qdrant vector DBs"
+    },
+    {
+      "title": "Cloud Security & Compliance",
+      "content": "Least-privilege IAM, KMS encryption at rest, TLS in transit, S3 access tightening, WAF rules, security headers, Secrets Manager rotation, pentest & audit remediation, CloudTrail, VPC Flow Logs, AWS Backup"
+    },
+    {
+      "title": "Observability, Runbooks & On-Call",
+      "content": "CloudWatch dashboards & alarms, alert noise tuning, Prometheus, Grafana, OpenTelemetry, Splunk, ELK, weekly 24/7 on-call escalations, post-incident fixes, human + AI executable runbooks"
+    },
+    {
+      "title": "Databases & Data Pipelines",
+      "content": "Amazon RDS, Amazon Aurora, PostgreSQL, MySQL, MongoDB, SQL Server, Liquibase schema releases, query/capacity tuning, database security, Redshift & Databricks ETL integration"
+    },
+    {
+      "title": "Linux, Containers & Patching",
+      "content": "Linux (RHEL, Ubuntu), Docker, Kubernetes, Helm, ArgoCD, OS upgrades, runtime & EOL migrations, dependency patching, TLS/ACM certificate renewals, dedicated customer environment provisioning"
+    },
+    {
+      "title": "Scripting & Codebase Debugging",
+      "content": "Python (Boto3, FastAPI), Bash, PowerShell, AWS CLI, reading & tracing infrastructure-related bugs across Node.js/TypeScript, Java, C#/.NET, and Go services"
+    }
+  ],
+  "achievements": [
+    {
+      "tag": "Terraform GitOps & AI Review",
+      "text": "Managed multi-region AWS infrastructure through modular Terraform and pull-request GitOps pipelines, leveraging AI assistants to draft and explain plans while personally auditing create/change/destroy diffs before merge."
+    },
+    {
+      "tag": "AI Access & Security Controls",
+      "text": "Governed AI and automation access to cloud environments using scoped IAM roles, permission boundaries, session logging, secrets isolation, and human approval gates to bound blast radius and prevent prompt-injection or credential exposure."
+    },
+    {
+      "tag": "Security, Compliance & Pentest Fixes",
+      "text": "Hardened multi-tenant AWS accounts via KMS encryption, TLS enforcement, S3/IAM tightening, WAF/security headers, secret rotation, VPC Flow Logs, CloudTrail retention, and verified pentest and audit remediations."
+    },
+    {
+      "tag": "24/7 SRE, Databases & Automation",
+      "text": "Operated production RDS/Aurora/NoSQL databases, executed OS/EOL patching and certificate renewals, tuned monitoring alerts, authored AI-ready runbooks, and resolved 24/7 on-call escalations across Support and Engineering."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead DevOps Engineer",
+      "company": "AT&T Services Inc.",
+      "date_range": "08/2023 - Present",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "GitHub Actions",
+        "GitLab CI",
+        "ECS / EKS",
+        "IAM & Permission Boundaries",
+        "VPC & PrivateLink",
+        "Bedrock / Vector DBs",
+        "CloudWatch",
+        "Python",
+        "Bash",
+        "RDS"
+      ],
+      "impact": [
+        "Managed multi-region AWS infrastructure across EC2, EKS, ECS/Fargate, VPC, IAM, S3, and RDS using modular Terraform and pull-request GitOps pipelines with OIDC authentication, automated plan checks, and scheduled cross-region drift resolution.",
+        "Used AI tools daily to draft, explain, and review Terraform modules, IAM policies, and operational scripts, verifying every speculative plan for resource creation, modification, or destruction before approving merges.",
+        "Designed guardrails for AI-assisted cloud operations and agentic workflows by scoping IAM execution roles, enforcing permission boundaries, logging tool/model invocations to CloudTrail and CloudWatch, and requiring human approval gates for mutating actions.",
+        "Hardened AI and platform infrastructure by isolating MCP/API endpoints over AWS PrivateLink and VPC endpoints, storing credentials in Secrets Manager/Vault, and adding egress and prompt-injection safety checks.",
+        "Enforced encryption at rest (KMS), TLS in transit, strict S3/IAM policies, and automated secret rotation; partnered with security teams to drive vulnerability and audit findings to verified closure across lower and production environments.",
+        "Maintained audit readiness controls including centralized CloudTrail log retention, VPC Flow Logs, actionable CloudWatch alarms, and automated AWS Backup policies while keeping AI-assisted changes under identical PR review trails.",
+        "Designed and scaled AWS EKS and Terraform infrastructure for high-throughput vector search platforms (Milvus, Qdrant) and GPU workloads alongside isolated Databricks data pipeline accounts.",
+        "Built and tuned CloudWatch, Prometheus, Grafana, and OpenTelemetry dashboards to detect anomalies early, reduce noisy alerts, and standardize step-by-step runbooks readable by both on-call engineers and AI triage assistants.",
+        "Participated in on-call production support and escalations for Engineering and operations teams, replacing recurring manual requests with Python/Bash automation and self-service CI/CD workflows."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GlobalLogic",
+      "date_range": "03/2023 - 08/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "Docker",
+        "Kubernetes",
+        "GitLab CI",
+        "Python",
+        "Linux",
+        "IAM"
+      ],
+      "impact": [
+        "Operated multi-tenant Docker and Kubernetes workloads on AWS, managing auto-scaling Linux/Windows build runners, container image validation, and secure deployment pipelines.",
+        "Standardized pull-request-based GitLab CI workflows with Terraform plan/apply checks, controlled branch protections, secrets scanning, and container vulnerability remediation before production promotion.",
+        "Automated OS patching, base-image rebuilds, and runtime dependency updates across Linux environments to keep containerized services current and compliant with security baselines.",
+        "Troubleshot infrastructure, networking, and pipeline bugs across Python, Node.js, and Java microservices in partnership with development teams during production releases."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer II",
+      "company": "Akamai Technologies",
+      "date_range": "12/2021 - 03/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "CloudFormation",
+        "VPC & CloudFront",
+        "WAF",
+        "RDS",
+        "CloudWatch",
+        "Python",
+        "GitHub Actions"
+      ],
+      "impact": [
+        "Provisioned and maintained multi-region AWS infrastructure using Terraform modules, CloudFormation, and GitHub Actions PR workflows across EC2, VPC, Route 53, ALB/NLB, CloudFront, S3, and RDS.",
+        "Configured CloudFront distributions, WAF rules, TLS certificates, security headers, VPN/Direct Connect links, and security groups to protect external multi-tenant traffic.",
+        "Administered and tuned production relational databases on Amazon RDS, managing automated snapshots, storage scaling, parameter tuning, and AWS Backup / Elastic Disaster Recovery failover testing.",
+        "Provisioned and decommissioned dedicated customer and staging environments for engineering and support stakeholders, automating teardown and resource cleanup with Python and shell scripts.",
+        "Participated in 24/7 on-call escalation rotation, resolving production alerts using CloudWatch telemetry and updating operational runbooks and alarms after every incident."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer / Senior SRE",
+      "company": "Turvo India Pvt Ltd",
+      "date_range": "04/2020 - 12/2021",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "Python (FastAPI)",
+        "Kubernetes",
+        "RDS / PostgreSQL / MongoDB",
+        "Prometheus",
+        "Grafana",
+        "Secrets Manager"
+      ],
+      "impact": [
+        "Operated a multi-tenant SaaS logistics and payment platform on AWS using Terraform, Kubernetes, EC2, RDS, and Lambda, supporting weekly 24/7 on-call rotations and production incident triage.",
+        "Tightened IAM least-privilege access, enforced MFA, rotated keys via Secrets Manager, and wrote custom policy checks to remediate audit and vulnerability findings across AWS accounts.",
+        "Administered relational and NoSQL databases (Amazon RDS, PostgreSQL, MySQL, MongoDB) alongside Liquibase schema deployments, optimizing slow queries, connection pools, and backup verification.",
+        "Developed custom Prometheus exporters and internal FastAPI automation services in Python to surface SLO metrics, correlate noisy alerts, and automate Support and Engineering escalations.",
+        "Traced infrastructure-related application issues across Python, Java, and Node.js services, converting recurring troubleshooting steps into documented runbooks and automated remediation scripts."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "HCL Technologies",
+      "date_range": "02/2019 - 04/2020",
+      "project": "",
+      "client": "Mercedes-Benz Research & Development India",
+      "skills_used": [
+        "AWS",
+        "EC2",
+        "RDS",
+        "CloudFront",
+        "CloudWatch",
+        "Secrets Manager",
+        "CloudFormation",
+        "Ansible",
+        "ELK"
+      ],
+      "impact": [
+        "Supported multi-environment AWS applications (Demo, Test, Pentest, UAT, PROD), troubleshooting CloudWatch, RDS, ALB, CloudFront, ACM certificate renewals, and identity integrations.",
+        "Drove pentest and security review findings to verified fixes across Pentest and production environments, hardening IAM roles, Secrets Manager usage, and network security groups.",
+        "Led OS patching, runtime upgrades, and configuration enforcement across Linux and Windows EC2 fleets using Ansible, CloudFormation, and PowerShell.",
+        "Built centralized ELK and CloudWatch monitoring dashboards and tuned auto-scaling and RDS capacity during on-premises-to-AWS migrations."
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Mphasis Ltd",
+      "date_range": "08/2016 - 12/2018",
+      "project": "",
+      "client": "HPE",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "Ansible",
+        "Python",
+        "Bash",
+        "Linux",
+        "Splunk",
+        "GitLab"
+      ],
+      "impact": [
+        "Authored reusable Terraform modules and Ansible playbooks to provision and patch AWS compute, networking, and application environments through automated CI/CD workflows.",
+        "Automated AWS CLI administrative tasks, OS maintenance, certificate checks, and environment provisioning using Python and Bash scripts.",
+        "Monitored production logs and deployment health in Splunk, troubleshooting Linux system, database connectivity, and service configuration escalations.",
+        "Documented infrastructure configurations, deployment workflows, and troubleshooting runbooks for cross-functional engineering and operations teams."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate",
+    "GitLab Certified Associate",
+    "Microsoft Certified: Azure Fundamentals",
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Tailored AWS Cloud & AI Infrastructure Engineer resume matching PR-based Terraform GitOps, AI-in-the-loop review, IAM permission boundaries, MCP/agent security, SOC 2/audit readiness controls, CloudWatch/Prometheus observability, RDS/NoSQL DB administration, Linux/Docker, and 24/7 on-call."
+  ]
+}

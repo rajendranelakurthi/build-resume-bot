@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Rajendra Prasad N - AWS Cloud &amp; AI Infrastructure Engineer</title>
+
+<style>
+*{box-sizing:border-box;}
+body{margin:0;padding:12px 0;font-family:Arial,Helvetica,sans-serif;background:#f2f4f7;color:#222;line-height:1.4;-webkit-print-color-adjust:exact;print-color-adjust:exact;}
+.resume-page{width:190mm;min-height:277mm;margin:0 auto;background:#ffffff;box-shadow:0 8px 24px rgba(15,57,112,.12);}
+header{background:linear-gradient(120deg,#174a8b,#0f3970);color:white;padding:18px 26px;display:flex;justify-content:space-between;gap:18px;}
+.header-left{max-width:118mm;}
+.header-left h1{margin:0;font-size:30px;letter-spacing:.4px;font-weight:800;}
+.role{margin-top:6px;font-size:13px;font-weight:700;color:#ffc400;text-transform:uppercase;}
+.header-right{text-align:right;font-size:12px;line-height:1.55;}
+.header-right a{color:white;text-decoration:none;word-break:break-word;}
+.content{padding:18px 26px 22px;}
+.summary-box{background:#f6f9fd;border-left:4px solid #174a8b;padding:12px 14px;border-radius:6px;font-size:13px;margin-bottom:18px;}
+.section-title{font-size:16px;color:#174a8b;text-transform:uppercase;font-weight:800;border-bottom:2px solid #174a8b;padding-bottom:5px;margin:20px 0 12px 0;page-break-after:avoid;}
+.certifications-grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:6px;page-break-inside:avoid;break-inside:avoid;align-items:start;}
+.cert-card{background:#fbfdff;border:1px solid #e1e8f2;border-radius:8px;padding:8px 6px;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;page-break-inside:avoid;break-inside:avoid;min-height:140px;}
+.cert-badge-svg{width:100%;max-width:92px;height:auto;display:block;}
+.cert-label{margin-top:6px;font-size:10px;font-weight:700;line-height:1.25;color:#173b6b;}
+.skills-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;}
+.skill-card{background:#f6f9fd;border:1px solid #d9e1ec;border-radius:8px;padding:11px 12px;page-break-inside:avoid;break-inside:avoid;}
+.skill-card h3{margin:0 0 5px 0;font-size:11px;color:#e06300;text-transform:uppercase;}
+.skill-card p{margin:0;font-size:11.5px;}
+.job-block{margin-bottom:18px;page-break-inside:avoid;break-inside:avoid;}
+.job-header{display:flex;justify-content:space-between;align-items:flex-start;gap:12px;margin-bottom:5px;}
+.job-title{font-weight:700;font-size:14px;}
+.company-name{color:#174a8b;font-weight:700;}
+.job-meta{font-size:11.5px;color:#666;white-space:nowrap;}
+.job-details{font-size:11.25px;color:#444;margin:0 0 7px 0;line-height:1.45;}
+.job-details div{margin-bottom:2px;}
+ul{margin:0;padding-left:18px;}
+li{font-size:11.5px;margin-bottom:4px;}
+.tag{color:#174a8b;font-weight:700;}
+.education-grid{display:grid;grid-template-columns:1fr;gap:10px;margin-bottom:8px;}
+.education-card{background:#f6f9fd;border:1px solid #d9e1ec;border-radius:8px;padding:11px 12px;page-break-inside:avoid;break-inside:avoid;font-size:11.5px;}
+.education-row{display:flex;align-items:center;gap:16px;}
+.education-copy{min-width:0;}
+.education-card strong{display:block;margin-bottom:3px;}
+.education-logo{width:auto;max-width:140px;max-height:56px;height:auto;display:block;flex:0 0 auto;object-fit:contain;object-position:left center;}
+@page{size:A4 portrait;margin:8mm;}
+@media print{
+html,body{width:210mm;}
+body{background:white;padding:0;font-size:11px;line-height:1.32;}
+.resume-page{width:194mm;min-height:auto;margin:0 auto;box-shadow:none;}
+header{padding:14px 18px;gap:14px;}
+.header-left{max-width:118mm;}
+.header-left h1{font-size:25px;}
+.role{font-size:11.5px;margin-top:4px;}
+.header-right{font-size:10.5px;line-height:1.4;}
+.content{padding:12px 18px 16px;}
+.summary-box{font-size:11.25px;padding:10px 12px;margin-bottom:12px;}
+.section-title{font-size:13px;margin:14px 0 8px 0;padding-bottom:4px;border-bottom-width:2px;page-break-after:avoid;break-after:avoid;}
+.certifications-grid{grid-template-columns:repeat(5,minmax(0,1fr)) !important;gap:6px;}
+.cert-card{min-height:112px;padding:6px 4px;}
+.cert-badge-svg{max-width:74px;}
+.cert-label{font-size:8.5px;line-height:1.15;margin-top:5px;}
+.skills-grid{grid-template-columns:1fr 1fr !important;gap:8px;page-break-inside:auto;}
+.skill-card{padding:8px 9px;}
+.skill-card h3{font-size:9.5px;margin-bottom:4px;}
+.skill-card p{font-size:9.5px;line-height:1.28;}
+.job-block{margin-bottom:12px;}
+.job-title{font-size:12px;}
+.job-meta{font-size:9.5px;}
+.job-details{font-size:9.5px;line-height:1.3;margin-bottom:5px;}
+ul{padding-left:15px;}
+li{font-size:9.6px;line-height:1.26;margin-bottom:2px;}
+.education-grid{gap:8px;margin-bottom:6px;}
+.education-card{padding:8px 9px;font-size:9.8px;}
+.education-row{gap:12px;}
+.education-card strong{margin-bottom:2px;}
+.education-logo{width:auto;max-width:112px;max-height:42px;}
+a{text-decoration:none;color:inherit;}
+}
+@media (max-width:900px){body{padding:0;}.resume-page{width:100%;min-height:auto;box-shadow:none;}.certifications-grid{grid-template-columns:repeat(3,1fr);}.skills-grid{grid-template-columns:1fr;}.header-left{max-width:none;}.job-header{flex-direction:column;}.job-meta{white-space:normal;}.education-row{align-items:flex-start;}}
+@media (max-width:560px){.certifications-grid{grid-template-columns:repeat(2,1fr);}.cert-card{min-height:132px;}}
+</style>
+</head>
+<body>
+<div class="resume-page">
+<header>
+<div class="header-left">
+<h1>RAJENDRA PRASAD N</h1>
+<div class="role">Lead AWS Cloud &amp; AI Infrastructure Engineer | Terraform GitOps, Security &amp; SRE</div>
+</div>
+<div class="header-right">
+<div>rajendran.scm@gmail.com</div>
+<div>+1 (469) 926-4201</div>
+<div>Dallas, TX</div>
+<div><a href="https://www.linkedin.com/in/rajendranelakurthi">linkedin.com/in/rajendranelakurthi</a></div>
+<div><a href="https://rajendranelakurthi.github.io">rajendranelakurthi.github.io</a></div>
+</div>
+</header>
+<div class="content">
+<div class="summary-box"><strong>Lead AWS Cloud & AI Infrastructure Engineer with 10 years of production platform delivery, Terraform GitOps, security governance, and 24/7 SRE operations experience.</strong> Deep hands-on AWS depth across <strong>EC2, ECS/Fargate, EKS, Lambda, VPC, IAM, S3, CloudFront, RDS, Aurora, and CloudWatch</strong>, managing multi-region infrastructure through reusable Terraform modules, pull-request plan/apply workflows, and automated drift detection. Practical daily user of AI assistants (Claude) to draft, explain, and review Terraform changes and diagnostic scripts—paired with strict human plan verification, <strong>scoped IAM permission boundaries, session/audit logging, approval gates, and MCP/prompt-injection guardrails</strong>. Experienced enforcing encryption at rest/TLS in transit, tightening S3/IAM and WAF controls, remediating pentest and audit findings, administering relational/NoSQL databases, patching Linux fleets, and resolving production escalations across 24/7 on-call rotations.</div>
+<h2 class="section-title">Certifications</h2>
+<div class="certifications-grid">
+<div class="cert-card">
+<svg class="cert-badge-svg" viewBox="0 0 180 180" aria-hidden="true"><path d="M90 12 162 54V126L90 168 18 126V54Z" fill="#3136f0" stroke="#4fb0ff" stroke-width="5"/><text x="90" y="44" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">aws</text><text x="90" y="63" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">certified</text><line x1="48" y1="78" x2="132" y2="78" stroke="#9bb8ff" stroke-width="2"/><text x="90" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Solutions</text><text x="90" y="126" text-anchor="middle" font-size="18" font-weight="700" fill="#ffffff">Architect</text><text x="90" y="148" text-anchor="middle" font-size="12" font-weight="700" letter-spacing="2" fill="#ffffff">ASSOCIATE</text></svg>
+<div class="cert-label">AWS Certified Solutions Architect - Associate</div>
+</div>
+<div class="cert-card">
+<svg class="cert-badge-svg" viewBox="0 0 180 180" aria-hidden="true"><circle cx="90" cy="90" r="82" fill="#ffffff" stroke="#3b296e" stroke-width="5"/><circle cx="90" cy="90" r="72" fill="none" stroke="#d7d0ea" stroke-width="3"/><text x="90" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#2c235d">GITLAB</text><text x="90" y="61" text-anchor="middle" font-size="16" font-weight="700" fill="#2c235d">CERTIFIED</text><path d="M76 82 90 112 104 82 114 114 90 140 66 114Z" fill="#f36f21"/><path d="M76 82 90 112 104 82" fill="none" stroke="#2c235d" stroke-width="4" stroke-linejoin="round"/><text x="90" y="157" text-anchor="middle" font-size="13" font-weight="700" fill="#2c235d">ASSOCIATE</text></svg>
+<div class="cert-label">GitLab Certified Associate</div>
+</div>
+<div class="cert-card">
+<svg class="cert-badge-svg" viewBox="0 0 180 180" aria-hidden="true"><path d="M90 12 150 32 150 120Q150 162 90 178Q30 162 30 120V32Z" fill="#0c62b7" stroke="#123a7a" stroke-width="5"/><path d="M12 78Q90 60 168 78L160 124Q90 139 20 124Z" fill="#f7f7f7" stroke="#7a7a7a" stroke-width="3"/><text x="90" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#1e225f">Microsoft</text><text x="90" y="58" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="#555">CERTIFIED</text><text x="90" y="96" text-anchor="middle" font-size="18" font-weight="700" fill="#202020">AZURE</text><text x="90" y="118" text-anchor="middle" font-size="15" font-weight="700" fill="#202020">FUNDAMENTALS</text><path d="M90 133 96 150 114 150 99 160 105 176 90 166 75 176 81 160 66 150 84 150Z" fill="#ffffff"/></svg>
+<div class="cert-label">Microsoft Certified: Azure Fundamentals</div>
+</div>
+<div class="cert-card">
+<svg class="cert-badge-svg" viewBox="0 0 180 180" aria-hidden="true"><path d="M90 12 150 32 150 120Q150 162 90 178Q30 162 30 120V32Z" fill="#0a3d86" stroke="#123a7a" stroke-width="5"/><path d="M12 78Q90 60 168 78L160 124Q90 139 20 124Z" fill="#f7f7f7" stroke="#7a7a7a" stroke-width="3"/><text x="90" y="42" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Microsoft</text><text x="90" y="58" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="2" fill="#d9e2f7">CERTIFIED</text><text x="90" y="94" text-anchor="middle" font-size="17" font-weight="700" fill="#202020">AZURE</text><text x="90" y="116" text-anchor="middle" font-size="13" font-weight="700" fill="#202020">DEVOPS ENGINEER</text><text x="90" y="145" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">EXPERT</text><circle cx="68" cy="160" r="7" fill="#ffffff"/><circle cx="90" cy="160" r="7" fill="#ffffff"/><circle cx="112" cy="160" r="7" fill="#ffffff"/></svg>
+<div class="cert-label">Microsoft Certified: Azure DevOps Engineer Expert</div>
+</div>
+<div class="cert-card">
+<svg class="cert-badge-svg" viewBox="0 0 180 180" aria-hidden="true"><path d="M50 14H130L166 52V124L90 168 14 124V52Z" fill="#4f26c8" stroke="#7f63ff" stroke-width="5"/><circle cx="90" cy="38" r="16" fill="#ffffff"/><circle cx="90" cy="38" r="10" fill="none" stroke="#0096d6" stroke-width="4"/><text x="90" y="92" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">CERTIFIED</text><text x="90" y="118" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">MuleSoft</text><text x="90" y="138" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">Developer</text><text x="90" y="156" text-anchor="middle" font-size="12" font-weight="700" fill="#ffffff">LEVEL 1</text></svg>
+<div class="cert-label">MuleSoft Certified Developer - Level 1</div>
+</div>
+</div>
+<h2 class="section-title">AWS Infrastructure, GitOps &amp; AI Governance Highlights</h2>
+<ul>
+<li><span class="tag">Terraform GitOps &amp; AI Review</span> Managed multi-region AWS infrastructure through modular Terraform and pull-request GitOps pipelines, leveraging AI assistants to draft and explain plans while personally auditing create/change/destroy diffs before merge.</li>
+<li><span class="tag">AI Access &amp; Security Controls</span> Governed AI and automation access to cloud environments using scoped IAM roles, permission boundaries, session logging, secrets isolation, and human approval gates to bound blast radius and prevent prompt-injection or credential exposure.</li>
+<li><span class="tag">Security, Compliance &amp; Pentest Fixes</span> Hardened multi-tenant AWS accounts via KMS encryption, TLS enforcement, S3/IAM tightening, WAF/security headers, secret rotation, VPC Flow Logs, CloudTrail retention, and verified pentest and audit remediations.</li>
+<li><span class="tag">24/7 SRE, Databases &amp; Automation</span> Operated production RDS/Aurora/NoSQL databases, executed OS/EOL patching and certificate renewals, tuned monitoring alerts, authored AI-ready runbooks, and resolved 24/7 on-call escalations across Support and Engineering.</li>
+</ul>
+<h2 class="section-title">Core Technologies</h2>
+<div class="skills-grid">
+<div class="skill-card">
+<h3>AWS Core &amp; Multi-Tenant SaaS</h3>
+<p>EC2, ECS/Fargate, EKS, Lambda, VPC, Subnets, Route Tables, PrivateLink, Transit Gateway, IAM, S3, CloudFront, RDS, Aurora, Route 53, ALB/NLB, multi-account landing zones</p>
+</div>
+<div class="skill-card">
+<h3>Terraform &amp; PR GitOps</h3>
+<p>Reusable Terraform modules, remote S3 state &amp; DynamoDB locking, PR plan/apply workflows (GitHub Actions, GitLab CI, CodeBuild), plan blast-radius verification, cross-region drift remediation</p>
+</div>
+<div class="skill-card">
+<h3>AI Infrastructure &amp; Agent Governance</h3>
+<p>Daily AI-assisted Terraform/script review (Claude), scoped IAM roles &amp; permission boundaries, Bedrock invocation logging, MCP server &amp; credential isolation, prompt-injection &amp; approval gates, Milvus &amp; Qdrant vector DBs</p>
+</div>
+<div class="skill-card">
+<h3>Cloud Security &amp; Compliance</h3>
+<p>Least-privilege IAM, KMS encryption at rest, TLS in transit, S3 access tightening, WAF rules, security headers, Secrets Manager rotation, pentest &amp; audit remediation, CloudTrail, VPC Flow Logs, AWS Backup</p>
+</div>
+<div class="skill-card">
+<h3>Observability, Runbooks &amp; On-Call</h3>
+<p>CloudWatch dashboards &amp; alarms, alert noise tuning, Prometheus, Grafana, OpenTelemetry, Splunk, ELK, weekly 24/7 on-call escalations, post-incident fixes, human + AI executable runbooks</p>
+</div>
+<div class="skill-card">
+<h3>Databases &amp; Data Pipelines</h3>
+<p>Amazon RDS, Amazon Aurora, PostgreSQL, MySQL, MongoDB, SQL Server, Liquibase schema releases, query/capacity tuning, database security, Redshift &amp; Databricks ETL integration</p>
+</div>
+<div class="skill-card">
+<h3>Linux, Containers &amp; Patching</h3>
+<p>Linux (RHEL, Ubuntu), Docker, Kubernetes, Helm, ArgoCD, OS upgrades, runtime &amp; EOL migrations, dependency patching, TLS/ACM certificate renewals, dedicated customer environment provisioning</p>
+</div>
+<div class="skill-card">
+<h3>Scripting &amp; Codebase Debugging</h3>
+<p>Python (Boto3, FastAPI), Bash, PowerShell, AWS CLI, reading &amp; tracing infrastructure-related bugs across Node.js/TypeScript, Java, C#/.NET, and Go services</p>
+</div>
+</div>
+<h2 class="section-title">Professional Experience</h2>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">Lead DevOps Engineer</span> | <span class="company-name">AT&amp;T Services Inc.</span></div>
+<span class="job-meta">08/2023 - Present</span>
+</div>
+<div class="job-details">
+<div><strong>Skills Used:</strong> AWS, Terraform, GitHub Actions, GitLab CI, ECS / EKS, IAM &amp; Permission Boundaries, VPC &amp; PrivateLink, Bedrock / Vector DBs, CloudWatch, Python, Bash, RDS</div>
+</div>
+<ul>
+<li>Managed multi-region AWS infrastructure across EC2, EKS, ECS/Fargate, VPC, IAM, S3, and RDS using modular Terraform and pull-request GitOps pipelines with OIDC authentication, automated plan checks, and scheduled cross-region drift resolution.</li>
+<li>Used AI tools daily to draft, explain, and review Terraform modules, IAM policies, and operational scripts, verifying every speculative plan for resource creation, modification, or destruction before approving merges.</li>
+<li>Designed guardrails for AI-assisted cloud operations and agentic workflows by scoping IAM execution roles, enforcing permission boundaries, logging tool/model invocations to CloudTrail and CloudWatch, and requiring human approval gates for mutating actions.</li>
+<li>Hardened AI and platform infrastructure by isolating MCP/API endpoints over AWS PrivateLink and VPC endpoints, storing credentials in Secrets Manager/Vault, and adding egress and prompt-injection safety checks.</li>
+<li>Enforced encryption at rest (KMS), TLS in transit, strict S3/IAM policies, and automated secret rotation; partnered with security teams to drive vulnerability and audit findings to verified closure across lower and production environments.</li>
+<li>Maintained audit readiness controls including centralized CloudTrail log retention, VPC Flow Logs, actionable CloudWatch alarms, and automated AWS Backup policies while keeping AI-assisted changes under identical PR review trails.</li>
+<li>Designed and scaled AWS EKS and Terraform infrastructure for high-throughput vector search platforms (Milvus, Qdrant) and GPU workloads alongside isolated Databricks data pipeline accounts.</li>
+<li>Built and tuned CloudWatch, Prometheus, Grafana, and OpenTelemetry dashboards to detect anomalies early, reduce noisy alerts, and standardize step-by-step runbooks readable by both on-call engineers and AI triage assistants.</li>
+<li>Participated in on-call production support and escalations for Engineering and operations teams, replacing recurring manual requests with Python/Bash automation and self-service CI/CD workflows.</li>
+</ul>
+</div>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">Senior DevOps Engineer</span> | <span class="company-name">GlobalLogic</span></div>
+<span class="job-meta">03/2023 - 08/2023</span>
+</div>
+<div class="job-details">
+<div><strong>Skills Used:</strong> AWS, Terraform, Docker, Kubernetes, GitLab CI, Python, Linux, IAM</div>
+</div>
+<ul>
+<li>Operated multi-tenant Docker and Kubernetes workloads on AWS, managing auto-scaling Linux/Windows build runners, container image validation, and secure deployment pipelines.</li>
+<li>Standardized pull-request-based GitLab CI workflows with Terraform plan/apply checks, controlled branch protections, secrets scanning, and container vulnerability remediation before production promotion.</li>
+<li>Automated OS patching, base-image rebuilds, and runtime dependency updates across Linux environments to keep containerized services current and compliant with security baselines.</li>
+<li>Troubleshot infrastructure, networking, and pipeline bugs across Python, Node.js, and Java microservices in partnership with development teams during production releases.</li>
+</ul>
+</div>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">Senior DevOps Engineer II</span> | <span class="company-name">Akamai Technologies</span></div>
+<span class="job-meta">12/2021 - 03/2023</span>
+</div>
+<div class="job-details">
+<div><strong>Skills Used:</strong> AWS, Terraform, CloudFormation, VPC &amp; CloudFront, WAF, RDS, CloudWatch, Python, GitHub Actions</div>
+</div>
+<ul>
+<li>Provisioned and maintained multi-region AWS infrastructure using Terraform modules, CloudFormation, and GitHub Actions PR workflows across EC2, VPC, Route 53, ALB/NLB, CloudFront, S3, and RDS.</li>
+<li>Configured CloudFront distributions, WAF rules, TLS certificates, security headers, VPN/Direct Connect links, and security groups to protect external multi-tenant traffic.</li>
+<li>Administered and tuned production relational databases on Amazon RDS, managing automated snapshots, storage scaling, parameter tuning, and AWS Backup / Elastic Disaster Recovery failover testing.</li>
+<li>Provisioned and decommissioned dedicated customer and staging environments for engineering and support stakeholders, automating teardown and resource cleanup with Python and shell scripts.</li>
+<li>Participated in 24/7 on-call escalation rotation, resolving production alerts using CloudWatch telemetry and updating operational runbooks and alarms after every incident.</li>
+</ul>
+</div>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">Senior DevOps Engineer / Senior SRE</span> | <span class="company-name">Turvo India Pvt Ltd</span></div>
+<span class="job-meta">04/2020 - 12/2021</span>
+</div>
+<div class="job-details">
+<div><strong>Skills Used:</strong> AWS, Terraform, Python (FastAPI), Kubernetes, RDS / PostgreSQL / MongoDB, Prometheus, Grafana, Secrets Manager</div>
+</div>
+<ul>
+<li>Operated a multi-tenant SaaS logistics and payment platform on AWS using Terraform, Kubernetes, EC2, RDS, and Lambda, supporting weekly 24/7 on-call rotations and production incident triage.</li>
+<li>Tightened IAM least-privilege access, enforced MFA, rotated keys via Secrets Manager, and wrote custom policy checks to remediate audit and vulnerability findings across AWS accounts.</li>
+<li>Administered relational and NoSQL databases (Amazon RDS, PostgreSQL, MySQL, MongoDB) alongside Liquibase schema deployments, optimizing slow queries, connection pools, and backup verification.</li>
+<li>Developed custom Prometheus exporters and internal FastAPI automation services in Python to surface SLO metrics, correlate noisy alerts, and automate Support and Engineering escalations.</li>
+<li>Traced infrastructure-related application issues across Python, Java, and Node.js services, converting recurring troubleshooting steps into documented runbooks and automated remediation scripts.</li>
+</ul>
+</div>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">Senior DevOps Engineer</span> | <span class="company-name">HCL Technologies</span></div>
+<span class="job-meta">02/2019 - 04/2020</span>
+</div>
+<div class="job-details">
+<div><strong>Client:</strong> Mercedes-Benz Research &amp; Development India</div>
+<div><strong>Skills Used:</strong> AWS, EC2, RDS, CloudFront, CloudWatch, Secrets Manager, CloudFormation, Ansible, ELK</div>
+</div>
+<ul>
+<li>Supported multi-environment AWS applications (Demo, Test, Pentest, UAT, PROD), troubleshooting CloudWatch, RDS, ALB, CloudFront, ACM certificate renewals, and identity integrations.</li>
+<li>Drove pentest and security review findings to verified fixes across Pentest and production environments, hardening IAM roles, Secrets Manager usage, and network security groups.</li>
+<li>Led OS patching, runtime upgrades, and configuration enforcement across Linux and Windows EC2 fleets using Ansible, CloudFormation, and PowerShell.</li>
+<li>Built centralized ELK and CloudWatch monitoring dashboards and tuned auto-scaling and RDS capacity during on-premises-to-AWS migrations.</li>
+</ul>
+</div>
+<div class="job-block">
+<div class="job-header">
+<div><span class="job-title">DevOps Engineer</span> | <span class="company-name">Mphasis Ltd</span></div>
+<span class="job-meta">08/2016 - 12/2018</span>
+</div>
+<div class="job-details">
+<div><strong>Client:</strong> HPE</div>
+<div><strong>Skills Used:</strong> AWS, Terraform, Ansible, Python, Bash, Linux, Splunk, GitLab</div>
+</div>
+<ul>
+<li>Authored reusable Terraform modules and Ansible playbooks to provision and patch AWS compute, networking, and application environments through automated CI/CD workflows.</li>
+<li>Automated AWS CLI administrative tasks, OS maintenance, certificate checks, and environment provisioning using Python and Bash scripts.</li>
+<li>Monitored production logs and deployment health in Splunk, troubleshooting Linux system, database connectivity, and service configuration escalations.</li>
+<li>Documented infrastructure configurations, deployment workflows, and troubleshooting runbooks for cross-functional engineering and operations teams.</li>
+</ul>
+</div>
+<h2 class="section-title">Education</h2>
+<div class="education-grid">
+<div class="education-card">
+<div class="education-row">
+
+<div class="education-copy">
+<strong>B.Tech (2009-2013) in Information Technology</strong>
+<div>Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</body>
+</html>
