@@ -52,3 +52,4 @@ Familiarity with GitOps tooling for Terraform and CI/CD platforms such as Circle
 Experience with data warehouses and pipelines (for example, Redshift and ETL tooling).
 Kubernetes/EKS experience.
 Experience at a small or early-stage company where you wore many hats.
+
