@@ -1,0 +1,31 @@
+{
+  "person": "Rajendra",
+  "person_id": "rajendra-prasad-n",
+  "domain": "aws-devops-amazon-connect-harness-sre",
+  "level": "Lead / Architect",
+  "target_role": "Lead AWS DevOps & SRE Architect (Amazon Connect & Harness)",
+  "experience_span": "05/2013 - Present (13+ years)",
+  "core_competencies": [
+    "Amazon Connect Cloud Contact Center Ecosystem",
+    "Harness CI/CD Pipeline Ownership",
+    "Terraform Mastery & Infrastructure as Code",
+    "Amazon Lex V2 Conversational Bots",
+    "AWS Lambda, API Gateway & DynamoDB",
+    "SRE Observability (CloudWatch, X-Ray & Contact Lens)",
+    "AWS OIDC Connectors & Least-Privilege IAM",
+    "GitOps, Operational Runbooks & Mentorship"
+  ],
+  "first_employer": {
+    "title": "DevOps Specialist",
+    "company": "Calin Info Systems, Hyderabad",
+    "date_range": "05/2013 - 07/2016",
+    "client": "Spocto, Monsanto",
+    "project": "Whiz SMS, Spocto"
+  },
+  "paths_relative_to": "invocation_directory",
+  "profile_path": "tailored_resume/rajendra-prasad-n/Rajendra-AWS-DevOps-Amazon-Connect-Harness.profile.json",
+  "html_path": "tailored_resume/rajendra-prasad-n/Rajendra-AWS-DevOps-Amazon-Connect-Harness.html",
+  "pdf_path": "tailored_resume/rajendra-prasad-n/Rajendra-AWS-DevOps-Amazon-Connect-Harness.pdf",
+  "docx_path": "tailored_resume/rajendra-prasad-n/Rajendra-AWS-DevOps-Amazon-Connect-Harness.docx",
+  "manifest_path": "tailored_resume/rajendra-prasad-n/Rajendra-AWS-DevOps-Amazon-Connect-Harness.json"
+}
