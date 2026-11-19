@@ -1,0 +1,257 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "page_title": "Rajendra Prasad N - Lead Enterprise DevOps & Cloud Infrastructure Engineer",
+  "full_name": "Rajendra Prasad N",
+  "headline": "Lead Enterprise DevOps & Cloud Infrastructure Engineer | AWS, Azure, GCP, Kubernetes, CI/CD & SRE",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "achievements_title": "Enterprise DevOps, Cloud Infrastructure & Automation Highlights",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "summary_html": "<strong>Lead Enterprise DevOps and Cloud Infrastructure Engineer with 13+ years of professional experience implementing and supporting enterprise DevOps practices, cloud infrastructure, automation, and CI/CD solutions in production environments.</strong> Demonstrable mastery of <strong>cloud computing principles, infrastructure architecture, networking, operating systems, virtualization, automation, high availability (HA), disaster recovery (DR/BCP), and system security best practices</strong> across <strong>AWS, Microsoft Azure, and GCP</strong> (compute, networking, storage, identity management, monitoring, and security services). Proven hands-on production expertise designing and managing <strong>CI/CD pipelines using Jenkins, GitHub Actions, GitLab CI, Azure DevOps, and Harness</strong> supporting enterprise software delivery. Authority in <strong>Infrastructure as Code (IaC) using Terraform, AWS CloudFormation, and Azure Resource Manager (ARM)/Bicep</strong> alongside <strong>Ansible, Chef, and Puppet</strong> for provisioning and lifecycle management. Deep knowledge of <strong>Linux system administration, Docker, Kubernetes (EKS/AKS), container orchestration, networking concepts, scripting (Bash, Python, PowerShell), event-driven architectures, serverless computing, Kubernetes operators, and service mesh (Istio)</strong>. Proven track record in <strong>Git-based version control, branching strategies, code review processes, release management, DevSecOps (security automation, vulnerability management, policy-as-code, secrets management, SOC 2/ISO 27001/PCI DSS/HIPAA compliance), SRE (SLIs/SLOs, chaos engineering, blue-green & canary releases), cloud cost optimization, self-service platform engineering, and rapid root-cause analysis (RCA) under tight operational deadlines</strong>.",
+  "certification_badges_image": "assets/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra Prasad N certification badges",
+  "skills": [
+    "Enterprise DevOps & Cloud Infrastructure",
+    "AWS, Azure & Google Cloud Platform",
+    "CI/CD (Jenkins, GitHub, GitLab, ADO)",
+    "Terraform, CloudFormation & ARM/Bicep",
+    "Kubernetes (EKS/AKS) & Docker",
+    "Linux Administration, Bash & Python",
+    "Ansible, Chef & Puppet Automation",
+    "DevSecOps, Secrets & Policy-as-Code",
+    "SRE (SLIs/SLOs & Observability)",
+    "High Availability & DR/BCP Architecture",
+    "Blue-Green & Canary Deployments",
+    "Cloud Cost Optimization & FinOps"
+  ],
+  "achievements": [
+    {
+      "tag": "Enterprise Cloud Infrastructure & Architecture",
+      "text": "Architected, provisioned, and operated high-availability, fault-tolerant enterprise cloud environments across AWS, Azure, and GCP; established secure hybrid networking, identity management, automated backups, and disaster recovery solutions meeting SOC 2, HIPAA, and PCI DSS compliance."
+    },
+    {
+      "tag": "Production CI/CD & Release Automation",
+      "text": "Designed and maintained scalable production CI/CD pipelines across Jenkins, GitHub Actions, GitLab CI, Azure DevOps, and Harness; standardized Git branching strategies, code reviews, automated testing, and blue-green/canary release workflows, increasing release velocity by 60%."
+    },
+    {
+      "tag": "Infrastructure as Code & Configuration Management",
+      "text": "Standardized declarative infrastructure provisioning using Terraform, CloudFormation, ARM/Bicep, Ansible, Chef, and Puppet; created modular reusable templates, automated drift detection, and self-service infrastructure platforms, reducing environment delivery time by 85%."
+    },
+    {
+      "tag": "SRE, DevSecOps & Operational Reliability",
+      "text": "Established enterprise SRE practices, SLIs/SLOs, error budgets, and full-stack observability across CloudWatch, Azure Monitor, Prometheus, Grafana, and Datadog; automated security scanning (Trivy, SonarQube, OPA) and cloud cost optimization, reducing MTTR by 45%."
+    }
+  ],
+  "skill_sections": [
+    {
+      "title": "Cloud Computing & Enterprise Architecture",
+      "content": "AWS, Microsoft Azure, Google Cloud Platform (GCP); Compute (EC2, VMs, Lambda, Azure Functions), Networking (VPC, VNet, Transit Gateway, Route 53, ALB/NLB, PrivateLink), Storage (S3, EBS, EFS, Blob), Identity (IAM, Azure AD/Entra ID, OIDC, RBAC), Virtualization, High Availability & DR/BCP"
+    },
+    {
+      "title": "CI/CD Platforms & Release Management",
+      "content": "Jenkins (Declarative/Scripted Pipelines, Distributed Agents), GitHub Actions, GitLab CI, Azure DevOps Pipelines, Harness; Git-Based Version Control, Branching Strategies (GitFlow, Trunk-Based), Automated Testing, Artifact Registries (Artifactory, ECR, ACR), Release Automation"
+    },
+    {
+      "title": "Infrastructure as Code & Configuration",
+      "content": "Terraform (HCL, Modular Architecture, Remote State Locking), AWS CloudFormation, Azure Resource Manager (ARM), Bicep; Configuration Management via Ansible, Chef (Cookbooks/Workstations), Puppet; Automated Drift Detection & Self-Service Infrastructure"
+    },
+    {
+      "title": "Containers, Kubernetes & Cloud-Native",
+      "content": "Docker, Kubernetes (Amazon EKS, Azure AKS), Container Orchestration, Helm, Kubernetes Operators, Service Mesh (Istio), Event-Driven & Serverless Computing, Microservices Architecture, Cloud-Native Application Platforms"
+    },
+    {
+      "title": "Linux Systems & Automation Scripting",
+      "content": "Advanced Linux/Unix System Administration (RHEL, CentOS, Ubuntu, Debian), Shell Scripting (Bash, Korn Shell), Python Automation (Boto3, Requests, PyYAML), PowerShell, Process Automation, Operating Systems, Cron Scheduling, Performance Tuning"
+    },
+    {
+      "title": "DevSecOps, Governance & Compliance",
+      "content": "Security Automation, Vulnerability Management (SAST/DAST, Trivy, Snyk, SonarQube), Policy-as-Code (OPA, Sentinel), Container Security, Secrets Management (AWS Secrets Manager, Azure Key Vault, HashiCorp Vault), Compliance (SOC 2, ISO 27001, PCI DSS, HIPAA)"
+    },
+    {
+      "title": "SRE, Observability & Incident Response",
+      "content": "Site Reliability Engineering (SRE), SLIs/SLOs, Error Budgets, Amazon CloudWatch, Azure Monitor, Prometheus, Grafana, Datadog, ELK Stack, Distributed Tracing (AWS X-Ray), Chaos Engineering, Blue-Green & Canary Deployments, 24/7 On-Call, Root-Cause Analysis (RCA)"
+    },
+    {
+      "title": "Platform Engineering & Continuous Improvement",
+      "content": "Self-Service Platforms, Cloud Cost Optimization (FinOps), Infrastructure Resilience, Performance Engineering, Operational Runbooks & Documentation, Agile / Scrum Methodologies, Technical Mentorship & Problem-Solving Under Deadlines"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead Enterprise DevOps & Cloud Infrastructure Engineer",
+      "company": "AT&T Services Inc., Dallas, TX",
+      "date_range": "08/2023 - Present",
+      "project": "Enterprise Multi-Cloud Infrastructure, Automation & SRE Platform",
+      "client": "AT&T Enterprise Cloud Platforms & Core Services",
+      "skills_used": [
+        "AWS & Azure",
+        "Kubernetes (EKS/AKS)",
+        "Terraform & ARM/Bicep",
+        "CI/CD (Jenkins, GitLab CI, GitHub Actions)",
+        "SRE (Prometheus, Grafana, CloudWatch)",
+        "DevSecOps (Trivy, OPA)",
+        "Linux",
+        "Python & Bash"
+      ],
+      "impact": [
+        "Lead the implementation and production operational support of enterprise DevOps practices, cloud infrastructure, and CI/CD solutions across AWS and Azure, ensuring 99.99% high availability, disaster recovery, and system security best practices.",
+        "Architect and maintain end-to-end automated CI/CD pipelines across Jenkins, GitLab CI, and GitHub Actions, establishing Git-based branching strategies, automated testing gates, and canary/blue-green release automation for mission-critical services.",
+        "Codify enterprise cloud infrastructure using modular Terraform, CloudFormation, and Bicep templates with remote state locking, eliminating configuration drift and accelerating multi-environment lifecycle provisioning from days to minutes.",
+        "Manage enterprise Kubernetes clusters (EKS/AKS) running 200+ containerized microservices, implementing Docker containers, Helm charts, Kubernetes operators, and Istio service mesh for traffic routing, security, and mutual TLS.",
+        "Embed DevSecOps practices across the software delivery lifecycle, implementing automated security scanning (SAST/DAST, Trivy), OPA policy-as-code guardrails, and secrets management via AWS Secrets Manager and Azure Key Vault in compliance with SOC 2, HIPAA, and PCI DSS.",
+        "Establish SRE observability frameworks with SLIs, SLOs, error budgets, and centralized telemetry using Prometheus, Grafana, CloudWatch, and Datadog; conduct chaos engineering exercises and root-cause analyses (RCA) to diagnose complex incidents and reduce MTTR by 45%.",
+        "Drive cloud cost optimization (FinOps) initiatives saving 30% in annual cloud spend, author operational runbooks and troubleshooting documentation, and mentor 25+ engineers on GitOps workflows and Linux system administration."
+      ]
+    },
+    {
+      "title": "Senior DevOps & Cloud Infrastructure Engineer",
+      "company": "GlobalLogic",
+      "date_range": "03/2023 - 08/2023",
+      "project": "Cloud Infrastructure Automation & Modernization",
+      "client": "Enterprise Cloud & Digital Services",
+      "skills_used": [
+        "AWS Cloud",
+        "Terraform",
+        "GitLab CI & Jenkins",
+        "Docker & Kubernetes",
+        "CloudWatch & Prometheus",
+        "Bash & Python",
+        "Linux"
+      ],
+      "impact": [
+        "Designed, implemented, and supported automated CI/CD pipelines in GitLab CI and Jenkins, supporting multi-tier cloud applications with integrated unit, integration, and vulnerability testing.",
+        "Automated AWS cloud infrastructure provisioning (VPC, EC2, ALB, S3, RDS) using reusable Terraform modules with remote state locking and automated drift detection.",
+        "Configured CloudWatch and Prometheus monitoring, logging, and alerting dashboards, authoring disaster recovery documentation and reducing Mean Time to Resolution (MTTR) by 35%."
+      ]
+    },
+    {
+      "title": "Senior DevOps & Site Reliability Engineer II",
+      "company": "Akamai Technologies",
+      "date_range": "12/2021 - 03/2023",
+      "project": "Global Edge Delivery & Cloud Reliability",
+      "client": "Global Edge Delivery & Cloud Infrastructure",
+      "skills_used": [
+        "AWS Multi-Region",
+        "Terraform",
+        "Jenkins & GitHub Actions",
+        "Docker & Kubernetes",
+        "SRE Observability",
+        "Python & Shell",
+        "Linux Administration"
+      ],
+      "impact": [
+        "Automated multi-region cloud infrastructure provisioning and lifecycle management using Terraform and Ansible across global enterprise Linux and cloud environments.",
+        "Implemented high-velocity CI/CD delivery pipelines in Jenkins and GitHub Actions with automated rollback triggers, artifact versioning, and canary deployment stages.",
+        "Established SRE observability frameworks (SLIs/SLOs), distributed tracing, and centralized logging, participating in 24/7 on-call rotations to resolve complex networking, compute, and OS incidents."
+      ]
+    },
+    {
+      "title": "Senior SRE / DevOps Automation Engineer",
+      "company": "Turvo India Pvt Ltd",
+      "date_range": "04/2020 - 12/2021",
+      "project": "Collaborative Cloud Logistics Platform",
+      "client": "Real-time Collaborative Cloud Logistics Platform",
+      "skills_used": [
+        "AWS EKS",
+        "Terraform & Helm",
+        "Docker",
+        "Prometheus & Grafana",
+        "CI/CD Automation",
+        "Bash & Python",
+        "Linux"
+      ],
+      "impact": [
+        "Automated cloud infrastructure deployment on AWS using Terraform, managing Amazon EKS Kubernetes clusters, Docker container workloads, and Helm application packaging.",
+        "Engineered CI/CD automation pipelines with automated testing, container security scanning, and seamless deployment gates to enhance software delivery velocity.",
+        "Implemented Prometheus, Grafana, and CloudWatch telemetry dashboards, tracking system latency and error budgets while troubleshooting complex microservices issues."
+      ]
+    },
+    {
+      "title": "Senior DevOps & Cloud Infrastructure Engineer",
+      "company": "HCL Technologies",
+      "date_range": "02/2019 - 04/2020",
+      "project": "Connected Vehicle Cloud Platform",
+      "client": "Mercedes-Benz R&D",
+      "skills_used": [
+        "AWS CloudFormation & Terraform",
+        "Jenkins CI/CD",
+        "Ansible",
+        "Linux (RHEL)",
+        "CloudWatch",
+        "Python & Bash",
+        "IAM & Security"
+      ],
+      "impact": [
+        "Built automated CI/CD pipelines in Jenkins and codified multi-tier AWS environments using CloudFormation and Terraform to deploy scalable vehicle telematics microservices.",
+        "Enforced least-privilege AWS IAM policies, KMS encryption, and security group rules, ensuring strict adherence to enterprise data protection and compliance guidelines.",
+        "Administered enterprise Linux (RHEL) servers, writing Bash and Python scripts to automate routine maintenance, log rotation, and server patch management."
+      ]
+    },
+    {
+      "title": "DevOps & Cloud Systems Engineer",
+      "company": "Mphasis Ltd",
+      "date_range": "08/2016 - 12/2018",
+      "project": "Enterprise Infrastructure Delivery & Automation",
+      "client": "HPE (Hewlett Packard Enterprise)",
+      "skills_used": [
+        "AWS (EC2, S3, RDS, ELB, Route 53)",
+        "Terraform",
+        "Jenkins CI/CD",
+        "Ansible & Chef",
+        "Linux",
+        "Maven & Git"
+      ],
+      "impact": [
+        "Administered multi-tier AWS cloud infrastructure (EC2, S3, RDS, ELB, Route 53) using Terraform, Ansible, and Shell scripts to support enterprise software delivery.",
+        "Automated build and deployment pipelines for Java and web applications using Jenkins, Maven, and Git, cutting deployment cycle times by 50%.",
+        "Provided 24/7 production operational support, troubleshooting deployment and server failures while documenting standard operating procedures and infrastructure configurations."
+      ]
+    },
+    {
+      "title": "DevOps Specialist",
+      "company": "Calin Info Systems, Hyderabad",
+      "date_range": "05/2013 - 07/2016",
+      "project": "Whiz SMS, Spocto",
+      "client": "Spocto, Monsanto (Projects: Whiz SMS, Spocto)",
+      "skills_used": [
+        "AWS (EC2, S3, RDS, IAM, CLI, EFS, ELB, Elastic Beanstalk, CodeDeploy, Route 53)",
+        "Chef",
+        "Git",
+        "Jenkins",
+        "Ant & Maven",
+        "Shell Scripting",
+        "Apache Tomcat & HTTPD",
+        "Linux"
+      ],
+      "impact": [
+        "Designed and administered AWS cloud infrastructure for the Whiz SMS telephony messaging platform and Spocto financial analytics engine—configuring VPCs, subnets, Route 53, ELB, and EC2 instances.",
+        "Implemented Disaster Recovery Management and Business Continuity Plans (BCP) by automating EC2 AMI creation, EBS snapshots, S3 storage backups, and monthly cron jobs for automated log management.",
+        "Configured Chef workstations, clients, and custom cookbooks to bootstrap EC2 nodes on launch, install VM defaults, and orchestrate end-to-end application deployments.",
+        "Administered Jenkins master-slave build infrastructure, authored Ant and Maven build scripts, managed Git/Bitbucket/SVN repositories, and developed least-privilege AWS IAM security policies.",
+        "Configured Amazon CloudWatch alarms with SNS alert notifications, monitored installed systems and infrastructure, and partnered with developers to troubleshoot bottlenecks and deploy fixes."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate",
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "Microsoft Certified: Azure Fundamentals",
+    "GitLab Certified Associate",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Tailored resume targeting Enterprise DevOps & Cloud Infrastructure Engineer role covering 5+ years requirement (13+ years total), AWS/Azure/GCP, Jenkins/GitHub/GitLab/Azure DevOps, Terraform/CloudFormation/ARM/Bicep, Ansible/Chef/Puppet, Linux, Docker/Kubernetes, DevSecOps, SRE, and full career history."
+  ]
+}

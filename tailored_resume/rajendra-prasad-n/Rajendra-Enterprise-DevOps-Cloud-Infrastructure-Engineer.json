@@ -1,0 +1,35 @@
+{
+  "person": "Rajendra",
+  "person_id": "rajendra-prasad-n",
+  "domain": "enterprise-devops-cloud-infrastructure",
+  "level": "Lead",
+  "target_role": "Lead Enterprise DevOps & Cloud Infrastructure Engineer",
+  "experience_span": "05/2013 - Present (13+ years)",
+  "core_competencies": [
+    "Enterprise DevOps Practices & Cloud Infrastructure",
+    "Multi-Cloud (AWS, Azure & Google Cloud Platform)",
+    "CI/CD Automation (Jenkins, GitHub Actions, GitLab CI, Azure DevOps, Harness)",
+    "Infrastructure as Code (Terraform, CloudFormation, ARM/Bicep)",
+    "Linux Systems Administration & Automation Scripting (Bash, Python, PowerShell)",
+    "Docker & Kubernetes (Amazon EKS, Azure AKS, Helm, Operators, Service Mesh)",
+    "Configuration Management (Ansible, Chef, Puppet)",
+    "DevSecOps, Secrets Management & Compliance (SOC 2, ISO 27001, PCI DSS, HIPAA)",
+    "SRE Observability (CloudWatch, Prometheus, Grafana, Datadog)",
+    "High Availability, Disaster Recovery & Chaos Engineering",
+    "Cloud Cost Optimization (FinOps) & Self-Service Platform Engineering"
+  ],
+  "first_employer": {
+    "title": "DevOps Specialist",
+    "company": "Calin Info Systems, Hyderabad",
+    "date_range": "05/2013 - 07/2016",
+    "client": "Spocto, Monsanto",
+    "project": "Whiz SMS, Spocto"
+  },
+  "paths_relative_to": "invocation_directory",
+  "profile_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.profile.json",
+  "html_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.html",
+  "pdf_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.pdf",
+  "docx_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.docx",
+  "md_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.md",
+  "manifest_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-DevOps-Cloud-Infrastructure-Engineer.json"
+}
