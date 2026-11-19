@@ -1,0 +1,34 @@
+{
+  "person": "Rajendra",
+  "person_id": "rajendra-prasad-n",
+  "domain": "enterprise-cloud-devops-platform-sre",
+  "level": "Lead / Architect",
+  "target_role": "Lead Enterprise Cloud DevOps & Platform Reliability Engineer",
+  "experience_span": "05/2013 - Present (13+ years)",
+  "core_competencies": [
+    "Enterprise Multi-Cloud Infrastructure (AWS, Azure & GCP)",
+    "CI/CD Pipelines (Jenkins, GitHub Actions, GitLab CI, Azure DevOps)",
+    "Infrastructure as Code (Terraform, CloudFormation, ARM/Bicep)",
+    "Linux Systems Administration & Scripting (Bash, Python, PowerShell)",
+    "Docker & Kubernetes (EKS/AKS, Helm, Operators, Service Mesh)",
+    "Configuration Management (Ansible, Chef, Puppet)",
+    "DevSecOps, Secrets Management & Compliance (SOC 2, HIPAA, PCI DSS)",
+    "SRE Observability (CloudWatch, Prometheus, Grafana, Datadog)",
+    "High Availability, DR/BCP & Chaos Engineering",
+    "Cloud Cost Optimization (FinOps) & Self-Service Platform Engineering"
+  ],
+  "first_employer": {
+    "title": "DevOps Specialist",
+    "company": "Calin Info Systems, Hyderabad",
+    "date_range": "05/2013 - 07/2016",
+    "client": "Spocto, Monsanto",
+    "project": "Whiz SMS, Spocto"
+  },
+  "paths_relative_to": "invocation_directory",
+  "profile_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.profile.json",
+  "html_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.html",
+  "pdf_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.pdf",
+  "docx_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.docx",
+  "md_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.md",
+  "manifest_path": "tailored_resume/rajendra-prasad-n/Rajendra-Enterprise-Cloud-DevOps-Platform-SRE.json"
+}
