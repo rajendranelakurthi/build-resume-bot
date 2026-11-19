@@ -1,0 +1,246 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "page_title": "Rajendra Prasad N - Cloud Infrastructure & Automation",
+  "full_name": "Rajendra Prasad N",
+  "headline": "Cloud Infrastructure & Automation | Terraform, Kubernetes & Technical Review",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "achievements_title": "Relevant Cloud Engineering Experience",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "summary_html": "<strong>Cloud and DevOps engineer with 10+ years of professional infrastructure, operations, and automation experience, including hands-on Azure and production Kubernetes.</strong> Designs repeatable infrastructure and deployment workflows with <strong>Terraform, ARM templates / Bicep, Ansible, Python, and CI/CD</strong>. Deep experience in containers and networking, production troubleshooting, security controls, and operational documentation. Brings practical engineering judgment to realistic cloud infrastructure tasks, correctness checks, root-cause analysis, and clear technical explanations that other engineers can review.",
+  "certification_badges_image": "assets/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra Prasad N certification badges",
+  "skills": [
+    "Azure",
+    "Terraform",
+    "Infrastructure as code",
+    "Cloud infrastructure",
+    "Automation",
+    "Kubernetes",
+    "Containers",
+    "Networking",
+    "Python",
+    "Bash",
+    "PowerShell",
+    "CI/CD",
+    "Root-cause analysis",
+    "Technical documentation"
+  ],
+  "achievements": [
+    {
+      "tag": "Infrastructure as Code",
+      "text": "Automated infrastructure provisioning and environment configuration with Terraform, Azure ARM templates, Ansible, and pipeline validation."
+    },
+    {
+      "tag": "Containers & Networking",
+      "text": "Operated production AKS and Kubernetes workloads with Docker and Helm; supported application connectivity, DNS, load balancing, and private networking."
+    },
+    {
+      "tag": "Failure Investigation",
+      "text": "Troubleshot pipeline, container, deployment, and service integration failures across distributed engineering teams."
+    },
+    {
+      "tag": "Reviewable Documentation",
+      "text": "Authored operational runbooks, deployment guides, architecture diagrams, and recovery procedures for engineering handoffs and production support."
+    }
+  ],
+  "skill_sections": [
+    {
+      "title": "Cloud & Infrastructure as Code",
+      "content": "Microsoft Azure, Terraform (HCL), ARM templates / Bicep, Ansible, YAML, JSON; repeatable provisioning, environment configuration, validation and policy checks"
+    },
+    {
+      "title": "Containers & Orchestration",
+      "content": "Docker, Kubernetes, AKS, Helm, Argo CD / GitOps; deployments, node pools, ingress, service discovery, ConfigMaps, workload health and runtime dependencies"
+    },
+    {
+      "title": "Networking & Security",
+      "content": "VNets, private endpoints, NSGs, DNS, load balancing, VPN, service-to-service connectivity, managed identities, Azure Key Vault, least privilege and vulnerability remediation"
+    },
+    {
+      "title": "Automation & CI/CD",
+      "content": "Python, Bash, PowerShell, GitHub Actions, GitLab CI, Jenkins, REST APIs, FastAPI; build agents, reusable workflows, artifact promotion and deployment checks"
+    },
+    {
+      "title": "Troubleshooting & Observability",
+      "content": "Azure Monitor, Log Analytics, Application Insights, Prometheus, Grafana, ELK, Splunk; logs, metrics, incident investigation, failure isolation and root-cause analysis"
+    },
+    {
+      "title": "Technical Reasoning & Documentation",
+      "content": "Architecture diagrams, runbooks, deployment and recovery procedures, known issues, technical tradeoffs, peer knowledge sharing and distributed team collaboration"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead Gen AI DevOps Engineer",
+      "company": "AT&T Services Inc.",
+      "date_range": "08/2023 - Present",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "AKS",
+        "Terraform",
+        "ARM",
+        "Helm",
+        "GitHub Actions",
+        "Azure Monitor",
+        "Python",
+        "PowerShell"
+      ],
+      "impact": [
+        "Automated infrastructure provisioning and operational workflows with Terraform, Azure ARM templates, Ansible, Python, Bash, and PowerShell.",
+        "Operated production AKS clusters and Helm-based releases; investigated infrastructure API, deployment, and service integration issues.",
+        "Built GitHub Actions delivery workflows with branching standards, approvals, artifact versioning, Terraform validation, and pre-deployment policy checks.",
+        "Supported infrastructure for Milvus vector search and GPU-enabled workloads, coordinating platform requirements and production readiness.",
+        "Implemented Azure Monitor, Prometheus, and Grafana monitoring and logging to support production investigation and service restoration.",
+        "Authored architecture documentation, deployment guides, and recovery runbooks; communicated technical risks and dependencies across application, infrastructure, and security teams."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GlobalLogic",
+      "date_range": "03/2023 - 08/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Ansible",
+        "GitLab CI",
+        "Jenkins",
+        "Bash",
+        "PowerShell"
+      ],
+      "impact": [
+        "Administered Kubernetes applications and Docker workloads; investigated pipeline, container, dependency, and deployment failures with development teams.",
+        "Standardized container image validation, runner configuration, reusable GitLab CI templates, and branch protections during Jenkins pipeline migration.",
+        "Automated environment configuration with Terraform, Ansible, YAML, Bash, and PowerShell; documented troubleshooting procedures and trained technical staff."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer II",
+      "company": "Akamai Technologies",
+      "date_range": "12/2021 - 03/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Terraform",
+        "Kubernetes",
+        "Docker",
+        "Helm",
+        "GitHub Actions",
+        "Argo CD",
+        "Python",
+        "PowerShell"
+      ],
+      "impact": [
+        "Provisioned infrastructure with Terraform and supported networking, DNS, load balancing, VPN, and private connectivity.",
+        "Delivered containerized microservices through Docker, Helm, Kubernetes manifests, GitHub Actions, and Argo CD GitOps workflows.",
+        "Resolved build, release, and deployment issues across distributed teams; automated recurring diagnostics and documented operational procedures."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer / Senior SRE",
+      "company": "Turvo India Pvt Ltd",
+      "date_range": "04/2020 - 12/2021",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "Python FastAPI",
+        "Prometheus",
+        "Grafana",
+        "JFrog Xray"
+      ],
+      "impact": [
+        "Designed Terraform and Kubernetes deployment automation for a payment platform and authored Helm charts for consistent application releases.",
+        "Developed Python FastAPI integrations for Jenkins, Jira, and JFrog; administered secure delivery tooling and policy controls.",
+        "Built application-specific Prometheus exporters and highly available monitoring stacks with Ansible; investigated product defects and security gaps with engineering teams."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "HCL Technologies",
+      "date_range": "02/2019 - 04/2020",
+      "project": "",
+      "client": "Mercedes-Benz Research & Development India",
+      "skills_used": [
+        "Kubernetes",
+        "Helm",
+        "Ansible",
+        "ELK",
+        "REST APIs",
+        "Bash",
+        "PowerShell"
+      ],
+      "impact": [
+        "Operated Kubernetes workloads and Helm packaging across multiple application environments, including test, UAT, and production.",
+        "Designed ELK monitoring and investigated database connectivity, identity integration, load balancing, and scaling issues.",
+        "Presented technical roadmaps to client stakeholders and documented architecture, deployment practices, and operational standards."
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Mphasis Ltd",
+      "date_range": "08/2016 - 12/2018",
+      "project": "",
+      "client": "HPE",
+      "skills_used": [
+        "Terraform",
+        "Ansible",
+        "Python",
+        "Bash",
+        "Splunk",
+        "Java",
+        "Maven",
+        "GitLab"
+      ],
+      "impact": [
+        "Built repeatable CI/CD pipelines for API, database, and UI components using Terraform, Ansible, YAML, and environment-specific configuration.",
+        "Supported Java middleware, build agents, artifact promotion, and Splunk log investigation; automated tasks with Python and Bash.",
+        "Documented build, deployment, and support procedures to make operational workflows repeatable across engineering teams."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology"
+    }
+  ],
+  "certifications": [
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "Microsoft Certified: Azure Fundamentals",
+    "GitLab Certified Associate",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Tailored to cloud infrastructure task design and model response evaluation JD. Evaluation section describes an approach, not a claim of prior formal model evaluation employment. Retains user-requested AT&T title and Azure focus; no new metrics, employers, credentials, or model evaluation achievements invented."
+  ],
+  "additional_sections": [
+    {
+      "title": "Approach to Cloud Task & Model Response Evaluation",
+      "entries": [
+        {
+          "title": "Production-grounded technical assessment",
+          "bullets": [
+            "Task design: define realistic Terraform, Kubernetes, or networking scenarios with explicit requirements, environment constraints, expected outcomes, and reproducible acceptance checks.",
+            "Response evaluation: assess correctness and reasoning against requirements and cloud behavior; examine subtle failure modes such as permissions, routing, dependencies, configuration, and recovery assumptions.",
+            "Auditability: document assumptions, supporting evidence, validation steps, failure conditions, and the rationale for each judgment so another engineer can reproduce the assessment."
+          ]
+        }
+      ]
+    }
+  ]
+}

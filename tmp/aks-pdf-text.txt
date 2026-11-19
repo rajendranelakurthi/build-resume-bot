@@ -1,0 +1,150 @@
+RAJENDRA P N
+LEAD AZURE DEVOPS ENGINEER | AI | K8S
+rajendran.scm@gmail.com
++1 (469) 926-4201
+Dallas, TX
+linkedin.com/in/rajendranelakurthi
+rajendranelakurthi.github.io
+Lead Azure DevOps Engineer with 10+ years of infrastructure automation and production platform experience. Hands-on expertise in
+reusable Terraform modules, Azure DevOps pipelines, AKS, GPU node pools, Milvus, Apache Airflow, and Neo4j operators. Works
+with Azure enterprise data services, PostgreSQL flexible server with pgvector, Blob Storage, Key Vault, ACR, and Azure Artifacts. Technical
+scope includes Spacelift / Terraform Enterprise, Microsoft Fabric, SailPoint, and Google Cloud FHIR/DICOM stores. Focused on secure
+infrastructure delivery, private connectivity, least-privilege access, centralized observability, and documented production operations.
+CERTIFICATIONS
+Microsoft
+C E R T I F I E D
+AZURE
+DEVOPS ENGINEER
+EXPERT
+Microsoft Certified: Azure DevOps
+Engineer Expert
+Microsoft
+C E R T I F I E D
+AZURE
+FUNDAMENTALS
+Microsoft Certified: Azure
+Fundamentals
+GITLAB
+CERTIFIED
+ASSOCIATE
+GitLab Certified Associate
+CERTIFIED
+MuleSoft
+Developer
+LEVEL 1
+MuleSoft Certified Developer - Level 1
+AZURE ENTERPRISE DATA PLATFORM HIGHLIGHTS
+AI & Data Workloads Deployed GPU node pools and Milvus vector-search services with persistent storage, workload isolation, backup, and restore validation.
+Secure Platform Operations Integrated workload identity, RBAC, Key Vault, registry delivery, network controls, and Azure Monitor into production AKS operations.
+Reusable Infrastructure Built reusable Terraform modules for Azure networking and AKS, with pipeline validation and repeatable environment provisioning.
+CORE TECHNOLOGIES
+IAM, OBSERVABILITY & DATA PROTECTION
+Microsoft Entra ID sign-in, RBAC, least privilege, SailPoint-governed groups,
+personal service accounts, JIT elevation; Azure Monitor, Log Analytics,
+telemetry and audit logs; Protected Health Information (PHI) exclusion
+THREE-PLANE DATA ARCHITECTURE
+Control Plane, Data Plane, Target Stores; high-assurance stage/prod and low-
+assurance dev/test separation; designated Azure subscriptions and resource
+groups; Microsoft Fabric integration
+IAC DELIVERY & PIPELINE AUTOMATION
+Terraform modules, Spacelift, Terraform Enterprise, Azure DevOps, GitHub
+Enterprise, deployment pipelines, subscriptions, resource groups, networking,
+security controls and service integrations
+AZURE PLATFORM SERVICES & STORAGE
+Azure Database for PostgreSQL flexible server, pgvector, Azure Blob Storage,
+Azure Key Vault, Azure Container Registry (ACR), Azure Artifacts, private
+endpoints and DNS
+PRIVATE AZURE-TO-ADL CONNECTIVITY
+Google Cloud Advanced Data Lake (ADL) integration: BigQuery, Cloud Storage,
+FHIR Store, DICOM Store; private connectivity, private endpoints, routing and
+DNS; no public internet exposure
+AKS DATA & AI WORKLOADS
+Azure Kubernetes Service (AKS), Apache Airflow, Milvus, Neo4j operators,
+custom workloads, GPU node pools, NVIDIA device plugin, Helm, persistent
+volumes and backup/restore
+PROFESSIONAL EXPERIENCE
+Lead Azure DevOps Engineer | AT&T Services Inc. 08/2023 - Present
+Skills Used: Azure, AKS, Kubernetes, Terraform, Bicep, Azure DevOps, Helm, Python, FastAPI, GPU Nodes, Milvus, Qdrant, Prometheus
+Deployed Milvus vector-search services through Helm; managed persistent storage, resource sizing, access controls, backup, and restore validation.
+Provisioned AKS, system and application node pools, networking, registry, and identity integrations using Terraform and Bicep.
+Deployed GPU node pools and validated NVIDIA device plugins, GPU resource requests, node affinity, and taints/tolerations.
+Delivered FastAPI and REST services through Azure DevOps, Azure Container Registry, and Helm with health probes and controlled rollouts.
+Owned AKS platform architecture and administration, aligning infrastructure automation, application onboarding, operational standards, and production readiness.
+Built Azure Monitor and Log Analytics dashboards and alerts for node health, application latency, pod restarts, and capacity.
+Administered Kubernetes namespaces, RBAC, workload identity, and quotas to isolate application access and resource consumption.
+Secured workloads with Key Vault secrets, image scanning, hardened containers, network policies, and TLS lifecycle management.
+Managed production escalations, upgrade readiness, capacity tuning, and recovery runbooks; documented technical tradeoffs and corrective actions.
+Senior DevOps Engineer | GlobalLogic 03/2023 - 08/2023
+Skills Used: Kubernetes, Docker, Helm, Git, Linux, CI/CD
+Engineered Kubernetes deployment patterns with Helm and version-controlled application manifests.
+Configured Kubernetes services and diagnosed service-connectivity failures with application teams.
+Standardized reusable delivery workflows for image builds, automated tests, and artifact publication.
+Integrated image validation, security checks, and release approvals into deployment pipelines.
+Administered namespaces and resource settings to align workloads with environment requirements.
+Managed ConfigMaps and secrets to separate runtime configuration from application images.
+Investigated pod scheduling and container startup failures using workload events and health signals.
+Maintained Linux and Windows build agents for repeatable pipeline execution.
+Validated staged rollouts with workload health checks and documented recovery steps and engineering handoffs.
+Senior DevOps Engineer II | Akamai Technologies 12/2021 - 03/2023
+Skills Used: Azure, AKS, Terraform, Helm, Argo CD, GPU Nodes, Python, Azure Monitor
+Correlated Azure Monitor, Log Analytics, and pipeline telemetry; maintained release runbooks and post-deployment checks.
+Provisioned Azure and AKS infrastructure with Terraform and ARM templates.
+Supported GPU-enabled AKS applications by checking workload placement and resource allocation.
+Deployed containerized services with Helm and Argo CD using version-controlled delivery workflows.
+Managed Kubernetes workload configuration and node-pool capacity across engineering environments.
+Reviewed AKS version compatibility and deployment manifests before planned upgrades.
+Supported secure application connectivity and investigated pod and network failures.
+Validated health probes, resource capacity, and maintenance requirements for release readiness.
+Built Python and PowerShell automation for environment validation and recurring administration.
+Senior DevOps Engineer / Senior SRE | Turvo India Pvt Ltd 04/2020 - 12/2021
+Skills Used: Azure, AKS, Terraform, Python, FastAPI, Jenkins, JFrog, Prometheus, Grafana
+Built reusable Terraform modules for Azure networking and AKS infrastructure.
+Standardized infrastructure provisioning and application deployment patterns across environments.
+Automated project onboarding and release coordination through platform APIs.
+Packaged Kubernetes microservices with Helm and environment-specific configuration.
+Aligned application secrets, health checks, and service dependencies for reliable releases.
+Administered CloudBees Jenkins, JFrog Artifactory, and Xray delivery tooling.
+Integrated SonarQube checks and controlled artifact promotion into release workflows.
+Developed Python FastAPI integrations connecting Jenkins, Jira, and JFrog workflows.
+Used Prometheus and Grafana for troubleshooting; automated support and recovery procedures with Ansible and Python.
+Senior DevOps Engineer | HCL Technologies 02/2019 - 04/2020
+Client: Mercedes-Benz Research & Development India
+Skills Used: Azure, Jenkins, ARM templates, Ansible, Helm, Key Vault
+Integrated Key Vault and secure database connectivity into application environments.
+Built Jenkins and Maven pipelines for REST microservices across engineering environments.
+Investigated failures with ELK, Azure Monitor, and Log Analytics and coordinated verified service recovery.
+Packaged Kubernetes services with Helm for repeatable application deployment.
+Automated Azure virtual machine provisioning with ARM templates.
+Configured Azure networking and Linux environments with Ansible and PowerShell.
+Troubleshot certificates, credentials, and application connectivity with engineering teams.
+Coordinated release promotion through testing, security validation, UAT, and production.
+Managed environment configuration and documented operational support procedures.
+DevOps Engineer | Mphasis Ltd 08/2016 - 12/2018
+Client: HPE
+Skills Used: Azure, Terraform, Ansible, Python, PowerShell, Linux
+Created repeatable deployment pipelines for API components.
+Coordinated database and UI component delivery through controlled release workflows.
+Automated Azure infrastructure provisioning using Terraform and ARM templates.
+Developed Python scripts for deployment preparation and operational diagnostics.
+Used PowerShell for platform administration and environment readiness checks.
+Maintained Git branching practices for consistent code promotion.
+Configured build agents and supported reliable pipeline execution.
+Applied Ansible automation to application provisioning and environment configuration.
+Troubleshot Linux, build, configuration, and release failures with engineering teams and documented recovery steps.
+ENTERPRISE DATA ARCHITECTURE & INTEGRATION EXPERTISE
+Azure Enterprise Data Environment
+Three-plane architecture: Control Plane, Data Plane, and Target Stores across designated Azure subscriptions and resource groups, separating high-assurance
+stage/prod from low-assurance dev/test.
+IaC delivery: reusable Terraform modules and deployment pipelines with Spacelift / Terraform Enterprise, Azure DevOps, and GitHub Enterprise for networking, security
+controls, platform services, and Microsoft Fabric integration points.
+Platform provisioning: AKS workloads for Apache Airflow, Milvus, Neo4j operators, and custom services; GPU node pools, PostgreSQL flexible server with pgvector,
+Blob Storage, Key Vault, ACR, and Azure Artifacts.
+Private data integration: Azure connectivity to the Google Cloud Advanced Data Lake (ADL), reaching BigQuery, Cloud Storage, FHIR Store, and DICOM Store through
+service-appropriate private endpoints and private routes without public internet exposure.
+Identity governance: Entra ID sign-in, role-based access control (RBAC), least-privilege permissions, SailPoint-governed groups, personal service accounts, and just-in-
+time (JIT) privileged elevation.
+Observability and compliance: centralized Azure Monitor telemetry and audit logs designed to exclude Protected Health Information (PHI), with application logging
+controls and pre-ingestion filtering validated against representative log samples.
+EDUCATION
+B.Tech (2009-2013) in Information Technology
+Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada

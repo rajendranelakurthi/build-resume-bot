@@ -1,0 +1,246 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "page_title": "Rajendra Prasad N - Lead Cloud Systems & Data Platform Architect",
+  "full_name": "Rajendra Prasad N",
+  "headline": "Lead Cloud & Data Platform Architect | AWS, Azure, Kubernetes, IaC & AI",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "achievements_title": "Cloud Architecture, Data Platforms & Delivery Highlights",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "summary_html": "<strong>Lead Cloud Architect and DevOps Engineer with 10 years of enterprise experience designing, developing, administering, and integrating scalable cloud systems across AWS, Microsoft Azure, and GCP.</strong> Deep expertise across <strong>IaaS, PaaS, and SaaS</strong> models, cloud networking, data governance, and security compliance. Experienced articulating <strong>current-state vs. desired-state architectures</strong>, conducting gap analyses, preparing IT justifications, and authoring diagrams/plans in <strong>Microsoft Visio, Office Suite (Word, Excel, PowerPoint), and MS Project</strong>. Hands-on mastery of <strong>Kubernetes, serverless, APIs, CI/CD, Terraform (HCL), CloudFormation, Azure ARM templates, Ansible, YAML/JSON, Helm, Python, Bash, Korn, and PowerShell</strong> alongside <strong>data lakes, ETL/ELT (Databricks), RDS/Aurora/PostgreSQL/MySQL/MongoDB/SQL Server, AI services</strong>, Agile/Scrum, and staff training.",
+  "certification_badges_image": "assets/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra Prasad N certification badges",
+  "skills": [
+    "Cloud Architecture (IaaS/PaaS/SaaS)",
+    "AWS, Azure & GCP Services",
+    "Kubernetes & Serverless",
+    "Terraform, CloudFormation & ARM",
+    "Ansible, YAML, JSON & HCL",
+    "Bash, Korn, PowerShell & Python",
+    "Cloud Data Lakes & ETL/ELT",
+    "Relational & NoSQL Databases",
+    "CloudWatch, Azure Monitor & ELK",
+    "Gap Analysis & Visio / MS Project",
+    "Agile / Scrum & Staff Training",
+    "Data Governance & Cloud Security"
+  ],
+  "achievements": [
+    {
+      "tag": "Scalable Cloud Architecture & Gap Analysis",
+      "text": "Designed and administered scalable cloud systems across IaaS, PaaS, and SaaS models; articulated current-state vs. desired-state architectures, identified technical gaps, and built phased remediation plans and IT justifications."
+    },
+    {
+      "tag": "Kubernetes, Serverless & API Integration",
+      "text": "Deployed, scaled, and maintained production Kubernetes (EKS/AKS) clusters and serverless infrastructure, integrating cloud APIs, microservices, and enterprise data workflows through CI/CD automation."
+    },
+    {
+      "tag": "IaC, Data Platforms & AI Services",
+      "text": "Standardized infrastructure and analytics platforms using Terraform, CloudFormation, Azure ARM templates, Ansible, Python, Bash, and Helm alongside Databricks ETL/data lake pipelines and cloud AI service environments."
+    },
+    {
+      "tag": "Governance, Monitoring & Staff Training",
+      "text": "Implemented cloud network security, data governance, and auditing/monitoring across CloudWatch, Azure Monitor, Prometheus, Grafana, and ELK while leading Visio documentation, standards creation, and staff training."
+    }
+  ],
+  "skill_sections": [
+    {
+      "title": "Cloud Platforms & Network Design",
+      "content": "AWS, Microsoft Azure, GCP exposure; IaaS, PaaS, SaaS delivery models; VPC, VNet, Transit Gateway, Direct Connect, VPN, PrivateLink, Route 53, ALB/NLB, NSGs, enterprise network architecture"
+    },
+    {
+      "title": "Infrastructure as Code & Scripting",
+      "content": "Terraform (HCL), AWS CloudFormation, Azure Resource Manager (ARM) / Bicep, Ansible, Chef, YAML, JSON, Bash, Korn shell, PowerShell, Python, Cloud CLI, Kubernetes Helm"
+    },
+    {
+      "title": "Kubernetes, Serverless & APIs",
+      "content": "Kubernetes (EKS, AKS, OpenShift, Rancher) deployment, scaling & maintenance; Docker, microservices, AWS Lambda / serverless infrastructure, REST APIs, API integrations (MuleSoft Certified), service mesh"
+    },
+    {
+      "title": "Data Lakes, Databases & AI Services",
+      "content": "Relational & NoSQL databases (Amazon RDS, Aurora, PostgreSQL, MySQL, MongoDB, SQL Server), Databricks data lakes & ETL/ELT best practices, structured/unstructured data, cloud AI services (Bedrock, Azure OpenAI, Milvus)"
+    },
+    {
+      "title": "Monitoring, Auditing & Security",
+      "content": "AWS CloudWatch, CloudTrail, Azure Monitor, Prometheus, Grafana, Splunk, ELK, AppDynamics, CNAPP/DevSecOps scanning (SonarQube, Fortify, Black Duck, Trivy, Xray), IAM, KMS, data governance & compliance"
+    },
+    {
+      "title": "CI/CD & Solution Implementation",
+      "content": "Jenkins, GitHub Actions, GitLab CI, AWS CodePipeline, Azure DevOps, ArgoCD, Git branching governance, system testing/scheduling/installation, defect analysis, incident troubleshooting"
+    },
+    {
+      "title": "Technical Writing & Planning Tools",
+      "content": "Microsoft Visio (architecture & data-flow diagramming), Microsoft Office Suite (Word, Excel, PowerPoint), Microsoft Project, standards & procedures, IT planning & justification, operational runbooks"
+    },
+    {
+      "title": "Agile, Training & Leadership",
+      "content": "Agile (Scrum) methodology & ceremonies (Acting Scrum Master), staff training & enablement prior to platform launch, overlapping deadline management, cross-team leadership & best-practice governance"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead DevOps Engineer",
+      "company": "AT&T Services Inc.",
+      "date_range": "08/2023 - Present",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Azure",
+        "EKS/AKS",
+        "Terraform",
+        "CloudFormation",
+        "ARM",
+        "Ansible",
+        "Databricks/ETL",
+        "Milvus/AI",
+        "CloudWatch",
+        "Python & Bash"
+      ],
+      "impact": [
+        "Designed, developed, and administered scalable cloud systems across AWS and Azure (IaaS, PaaS, SaaS), delivering full system integration, reporting, and production operations.",
+        "Articulated current-state vs. desired-state architectures, conducted gap analyses, authored Visio diagrams and standards, and collaborated with IT groups on planning and justification.",
+        "Architected, scaled, and maintained production Kubernetes (EKS/AKS) clusters, Helm charts, and serverless workflows, resolving cloud infrastructure APIs and service integrations.",
+        "Automated cloud infrastructure and analytics environments using Terraform (HCL), CloudFormation, Azure ARM templates, Ansible, YAML/JSON, Bash, and Python.",
+        "Engineered isolated Databricks data lake and ETL/ELT pipelines alongside Milvus vector search and AI service platforms, enforcing data governance, security, and IAM controls.",
+        "Implemented cloud monitoring, auditing, and logging across CloudWatch, CloudTrail, Azure Monitor, Prometheus, and Grafana, embedding DevSecOps security checks.",
+        "Oversaw technical documentation and staff training prior to platform rollouts, leading workshops and providing hands-on direction to engineering and operations teams."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GlobalLogic",
+      "date_range": "03/2023 - 08/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Azure",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Ansible",
+        "GitLab CI",
+        "Jenkins",
+        "Bash & PowerShell"
+      ],
+      "impact": [
+        "Led Kubernetes administration, containerization, and CI/CD modernization (GitLab CI, Jenkins) across overlapping deadlines and distributed engineering teams.",
+        "Analyzed existing build and deployment system limitations, defining target-state pipeline standards, container validation, and secure branch governance procedures.",
+        "Automated infrastructure provisioning and environment configuration using Terraform, Ansible, YAML, Bash, and PowerShell scripts.",
+        "Trained and mentored technical staff on Kubernetes operations, CI/CD best practices, and troubleshooting procedures prior to production handoffs."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer II",
+      "company": "Akamai Technologies",
+      "date_range": "12/2021 - 03/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "CloudFormation",
+        "VPC & Direct Connect",
+        "EKS & Helm",
+        "CloudWatch",
+        "Python & PowerShell"
+      ],
+      "impact": [
+        "Engineered scalable cloud networking and hybrid infrastructure using Terraform, CloudFormation, VPCs, Transit Gateway, Direct Connect, VPN, Route 53, and ALB/NLB.",
+        "Deployed containerized microservices and serverless integrations on Amazon EKS using Helm charts, GitHub Actions, and automated release workflows.",
+        "Implemented enterprise monitoring, auditing, and disaster recovery controls utilizing Amazon CloudWatch, AWS Backup, and Elastic Disaster Recovery.",
+        "Automated diagnostics, capacity reporting, and recurring tasks using Python, Bash, and PowerShell while writing operational procedures for engineering teams."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer / Senior SRE",
+      "company": "Turvo India Pvt Ltd",
+      "date_range": "04/2020 - 12/2021",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "RDS / PostgreSQL / MongoDB",
+        "Python (FastAPI)",
+        "Prometheus & Grafana",
+        "Agile / Scrum"
+      ],
+      "impact": [
+        "Administered cloud relational and NoSQL databases (Amazon RDS, Aurora, PostgreSQL, MySQL, MongoDB) and Liquibase schema releases for structured and unstructured data.",
+        "Developed REST API integrations in Python (FastAPI) connecting CI/CD, Jira, and artifact systems while deploying HA Prometheus and Grafana stacks via Ansible roles.",
+        "Evaluated system defects, latency bottlenecks, and security gaps across AWS accounts, implementing custom policy controls, IAM/MFA governance, and DevSecOps gates.",
+        "Collaborated in Agile/Scrum ceremonies and post-release retrospectives, translating recurring issues into documented standards and automated improvements."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "HCL Technologies",
+      "date_range": "02/2019 - 04/2020",
+      "project": "",
+      "client": "Mercedes-Benz Research & Development India",
+      "skills_used": [
+        "AWS",
+        "CloudFormation",
+        "Kubernetes & Helm",
+        "Ansible",
+        "RDS & Secrets Manager",
+        "ELK & CloudWatch",
+        "Korn / Bash & PowerShell",
+        "Scrum"
+      ],
+      "impact": [
+        "Served as Acting Scrum Master managing stories, epics, and Scrum ceremonies while coordinating cross-team project priorities and overlapping deadlines.",
+        "Assessed current-state on-premises workloads against desired cloud architectures, leading gap closure, modernization, and scaling on AWS (EC2, RDS, CloudFront).",
+        "Automated cloud provisioning, Kubernetes/Helm packaging, and Linux/Windows fleet enforcement using CloudFormation, Ansible, PowerShell, and Korn/Bash scripts.",
+        "Designed ELK and CloudWatch monitoring architectures, presented technical roadmaps to IT leadership, and conducted staff training on new deployment workflows."
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Mphasis Ltd",
+      "date_range": "08/2016 - 12/2018",
+      "project": "",
+      "client": "HPE",
+      "skills_used": [
+        "AWS",
+        "Terraform",
+        "Ansible",
+        "Chef",
+        "Python & Bash",
+        "Splunk",
+        "Java / Maven",
+        "GitLab"
+      ],
+      "impact": [
+        "Built and maintained automated CI/CD pipelines and Terraform/Ansible/Chef IaC templates to schedule, test, and install multi-tier API, database, and UI systems.",
+        "Supported relational database integrations, Java middleware platforms (Tomcat, JBoss), and centralized Splunk logging to diagnose system defects and business issues.",
+        "Automated operational tasks using Python, Bash, and AWS CLI while revising standards, architecture diagrams, and procedures in Word, Excel, and Visio."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology"
+    }
+  ],
+  "certifications": [
+    "AWS Certified Solutions Architect - Associate",
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "Microsoft Certified: Azure Fundamentals",
+    "GitLab Certified Associate",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Tailored Cloud Systems & Data Platform Architect resume aligning with scalable cloud IaaS/PaaS/SaaS systems, current-state vs. desired-state gap analysis, staff training, Visio/MS Office/MS Project documentation, Kubernetes/serverless/API integration, Terraform/CloudFormation/ARM/Ansible, databases/ETL/AI services, and Agile/Scrum without fabricating unsupported agency or unverified proprietary tools."
+  ]
+}

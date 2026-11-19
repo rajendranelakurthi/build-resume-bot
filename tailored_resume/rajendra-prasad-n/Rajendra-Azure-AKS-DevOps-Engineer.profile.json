@@ -1,0 +1,281 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "page_title": "Rajendra Prasad N - Azure AKS DevOps Engineer",
+  "full_name": "Rajendra Prasad N",
+  "headline": "Lead DevOps Engineer | Azure, AKS, CI/CD & Production Operations",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "achievements_title": "Production Platform & Delivery Highlights",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "summary_html": "<strong>Lead DevOps Engineer with 10+ years of infrastructure, operations, and enterprise application delivery experience, including Azure and production Kubernetes.</strong> Hands-on with <strong>Azure Kubernetes Service (AKS), Azure App Service, Azure Key Vault, Azure API Management, and managed identities</strong>. Operates containerized applications, CI/CD pipelines, API and file-transfer integrations, and service-to-service networking. Uses <strong>Azure Monitor, Log Analytics, and Application Insights</strong> for production monitoring and alerting. Owns vulnerability remediation, root-cause investigation, recovery runbooks, and reliable releases with Terraform, Helm, and GitHub Actions.",
+  "certification_badges_image": "assets/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra Prasad N certification badges",
+  "skills": [
+    "Azure",
+    "Azure Kubernetes Service (AKS)",
+    "Kubernetes",
+    "Docker",
+    "Helm",
+    "Terraform",
+    "Bicep",
+    "CI/CD",
+    "GitHub Actions",
+    "Azure DevOps",
+    "Argo CD",
+    "Azure Monitor",
+    "VNets",
+    "NSGs",
+    "REST APIs",
+    "Runbooks",
+    "Azure App Service",
+    "Azure Key Vault",
+    "Azure API Management",
+    "SFTP",
+    "Azure Blob Storage",
+    "Managed identities",
+    "Log Analytics",
+    "Application Insights",
+    "Private endpoints",
+    "Vulnerability remediation",
+    "Ingress controllers",
+    "Node pools",
+    "Service discovery",
+    "Pod-to-service connectivity"
+  ],
+  "achievements": [
+    {
+      "tag": "Production Kubernetes",
+      "text": "Deployed, scaled, and maintained production AKS clusters and Helm-based application releases, supporting cloud APIs and service integrations."
+    },
+    {
+      "tag": "Repeatable Releases",
+      "text": "Built CI/CD workflows, standardized artifact versioning and environment promotion, and coordinated production releases and incident response."
+    },
+    {
+      "tag": "Monitoring & Security",
+      "text": "Implemented Azure Monitor, Prometheus, and Grafana visibility alongside security scanning, identity controls, and delivery governance; expertise includes Log Analytics, Application Insights, and vulnerability remediation."
+    },
+    {
+      "tag": "Operational Ownership",
+      "text": "Authored deployment guides, recovery runbooks, and architecture documentation and coordinated application, infrastructure, and stakeholder teams."
+    }
+  ],
+  "skill_sections": [
+    {
+      "title": "Azure Application Platforms",
+      "content": "Azure Kubernetes Service (AKS), Azure App Service / App Services, Docker, Helm; application packaging, runtimes, dependencies, configuration, Azure Key Vault secrets management"
+    },
+    {
+      "title": "Production Kubernetes Operations",
+      "content": "Deployments, node pools, ingress controllers, service discovery, failing pods, unhealthy workloads, pod-to-service connectivity, root-cause analysis, Kubernetes services and ConfigMaps"
+    },
+    {
+      "title": "Integration & Identity",
+      "content": "Azure API Management (APIM), REST APIs, API integrations, SFTP, Azure Blob Storage, file transfers between environments, inter-instance connectivity, managed identities, service-to-service networking"
+    },
+    {
+      "title": "Azure Networking",
+      "content": "VNets (Virtual Networks), private endpoints, NSGs (network security groups), DNS, load balancing, VPN; application connectivity requirements and collaboration with networking teams"
+    },
+    {
+      "title": "CI/CD & Release Operations",
+      "content": "GitHub Actions, GitLab CI, Jenkins, Argo CD / GitOps; continuous integration and continuous delivery, reusable pipelines, artifact versioning, approvals, repeatable deployments, rollback procedures"
+    },
+    {
+      "title": "Monitoring & Alerting",
+      "content": "Azure Monitor, Log Analytics, Application Insights, Prometheus, Grafana, ELK, Splunk; application logs, dashboards, production alerting, incident investigation and recovery"
+    },
+    {
+      "title": "Vulnerability Remediation",
+      "content": "Container and application layer findings, scanner and penetration-test remediation, base image rebuilds, dependency upgrades, configuration fixes, exception tracking, remediation verification and closure"
+    },
+    {
+      "title": "Infrastructure, Automation & Documentation",
+      "content": "Terraform, ARM templates / Bicep, Ansible, YAML, Python, Bash, PowerShell; deployment and recovery runbooks, known issues, technical documentation, distributed teams and client communication"
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead Gen AI DevOps Engineer",
+      "company": "AT&T Services Inc.",
+      "date_range": "08/2023 - Present",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "AKS",
+        "Terraform",
+        "ARM",
+        "Helm",
+        "GitHub Actions",
+        "Azure Monitor",
+        "Python",
+        "PowerShell"
+      ],
+      "impact": [
+        "Operated scalable cloud systems across Azure, supporting application delivery, system integrations, and production operations.",
+        "Architected, scaled, and maintained production Kubernetes (AKS) clusters and Helm charts, resolving infrastructure API and service integration issues.",
+        "Containerized microservices using Docker, Helm, and Kubernetes manifests to provide consistent application packaging and runtime behavior across environments.",
+        "Built and maintained CI/CD pipelines with GitHub Actions; standardized branching, approvals, artifact versioning, and release execution.",
+        "Automated infrastructure provisioning and operational workflows with Terraform, Azure ARM templates, Ansible, Python, Bash, and PowerShell.",
+        "Implemented Azure Monitor, Prometheus, and Grafana monitoring and logging; integrated secure secrets handling, security checks, and policy validation into delivery workflows.",
+        "Coordinated production incident response, service restoration, and release support; authored deployment guides, recovery runbooks, and architecture documentation for engineering and operations teams."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GlobalLogic",
+      "date_range": "03/2023 - 08/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "Kubernetes",
+        "Docker",
+        "Terraform",
+        "Ansible",
+        "GitLab CI",
+        "Jenkins",
+        "Bash",
+        "PowerShell"
+      ],
+      "impact": [
+        "Administered Kubernetes applications using pods, deployments, and services; partnered with developers to troubleshoot container, pipeline, and deployment failures.",
+        "Managed Docker image build and runtime administration and standardized container image validation and secure release checks.",
+        "Migrated Jenkins pipelines to GitLab CI and standardized reusable templates, Linux/Windows build agents, branch protections, and runner configuration.",
+        "Automated infrastructure and environment configuration using Terraform, Ansible, YAML, Bash, and PowerShell; documented troubleshooting procedures and trained technical staff."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer II",
+      "company": "Akamai Technologies",
+      "date_range": "12/2021 - 03/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Terraform",
+        "Kubernetes",
+        "Docker",
+        "Helm",
+        "GitHub Actions",
+        "Argo CD",
+        "Python",
+        "PowerShell"
+      ],
+      "impact": [
+        "Deployed containerized microservices with Docker, Helm, Kubernetes manifests, GitHub Actions, and Argo CD GitOps workflows.",
+        "Provisioned cloud infrastructure with Terraform and supported networking, DNS, load balancing, VPN, and private connectivity.",
+        "Supported monitoring, backup, and disaster recovery controls and resolved build, release, and deployment failures across distributed teams.",
+        "Automated operational diagnostics and recurring tasks with Python, Bash, and PowerShell and maintained reusable operational procedures."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer / Senior SRE",
+      "company": "Turvo India Pvt Ltd",
+      "date_range": "04/2020 - 12/2021",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Terraform",
+        "Ansible",
+        "Kubernetes",
+        "Python FastAPI",
+        "Prometheus",
+        "Grafana",
+        "JFrog Xray"
+      ],
+      "impact": [
+        "Designed Terraform and Kubernetes deployment automation for a payment platform and authored Helm charts for consistent application releases.",
+        "Developed Python FastAPI integrations connecting Jenkins, Jira, and JFrog workflows; automated project onboarding through APIs.",
+        "Administered CloudBees Jenkins, JFrog Artifactory, and Xray tooling; integrated security and policy controls into software delivery.",
+        "Built application-specific Prometheus exporters and highly available Prometheus, Grafana, and Node Exporter monitoring stacks using Ansible.",
+        "Investigated product defects and security gaps with engineering teams and converted findings into documented standards and automation."
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "HCL Technologies",
+      "date_range": "02/2019 - 04/2020",
+      "project": "",
+      "client": "Mercedes-Benz Research & Development India",
+      "skills_used": [
+        "Kubernetes",
+        "Helm",
+        "Ansible",
+        "ELK",
+        "REST APIs",
+        "Bash",
+        "PowerShell"
+      ],
+      "impact": [
+        "Operated Kubernetes pods, deployments, services, and ConfigMaps; packaged multi-namespace application releases with Helm.",
+        "Supported REST microservices releases across test, penetration-test, UAT, and production environments and managed application configuration and secrets through centralized configuration and secrets controls.",
+        "Designed ELK monitoring for application and infrastructure metrics; troubleshot database connectivity, identity integrations, load balancing, and scaling.",
+        "Presented technical roadmaps and deployment practices to client stakeholders in Germany and documented operational standards and release workflows."
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Mphasis Ltd",
+      "date_range": "08/2016 - 12/2018",
+      "project": "",
+      "client": "HPE",
+      "skills_used": [
+        "Terraform",
+        "Ansible",
+        "Python",
+        "Bash",
+        "Splunk",
+        "Java",
+        "Maven",
+        "GitLab"
+      ],
+      "impact": [
+        "Built repeatable CI/CD pipelines for API, database, and UI components using Ansible, Terraform, YAML, and environment-specific configuration.",
+        "Managed build agents, Git branching standards, variable groups, and controlled artifact promotion across environments.",
+        "Supported Java applications on Tomcat and JBoss and used Splunk logging to investigate application and infrastructure issues.",
+        "Automated operational tasks with Python and Bash and documented build, deployment, and support procedures."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology"
+    }
+  ],
+  "certifications": [
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "Microsoft Certified: Azure Fundamentals",
+    "GitLab Certified Associate",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Azure-specific skills and operational capabilities added following user confirmation in this conversation. Employer names, job titles, dates, and certification names retained; no new metrics or Azure tenure inferred.",
+    "AT&T role title updated to Lead Gen AI DevOps Engineer at user request."
+  ],
+  "additional_sections": [
+    {
+      "title": "Azure Application Operations Expertise",
+      "entries": [
+        {
+          "title": "Application, Integration & Security Ownership",
+          "bullets": [
+            "Operate AKS and Azure App Service application packaging, deployments, runtimes, dependencies, and environment configuration; manage application secrets in Azure Key Vault.",
+            "Troubleshoot AKS node pools, ingress, service discovery, unhealthy workloads, failing pods, and pod-to-service connectivity through root-cause resolution.",
+            "Manage API exposure through Azure API Management, SFTP and Blob Storage transfers, inter-instance connectivity, managed identities, and service-to-service networking.",
+            "Build monitoring and alerting with Azure Monitor, Log Analytics, and Application Insights; maintain repeatable release workflows, rollback procedures, and deployment, recovery, and known-issue runbooks.",
+            "Remediate container and application vulnerabilities from finding to closure: rebuild base images, upgrade dependencies, fix configurations, track exceptions, and validate scanner and penetration-test findings.",
+            "Work with networking teams to define application requirements for VNets, private endpoints, and NSGs."
+          ]
+        }
+      ]
+    }
+  ]
+}
