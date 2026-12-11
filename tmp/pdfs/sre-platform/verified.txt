@@ -1,0 +1,166 @@
+Pages: 3
+RAJENDRA PRASAD N
+LEAD AZURE DEVOPS ENGINEER | AI | K8S
+rajendran.scm@gmail.com
++1 (469) 926-4201
+Dallas, TX
+linkedin.com/in/rajendranelakurthi
+rajendranelakurthi.github.io
+Accomplished Lead Azure DevOps, SRE, and Platform Engineer with 13+ years of hands-on expertise building, securing, and scaling
+enterprise cloud infrastructure, Kubernetes platforms, and automated delivery pipelines. Deep technical mastery of Microsoft Azure
+(compute, networking, storage, identity, monitoring, and security), complemented by advanced production Linux systems administration and
+Azure Kubernetes Service (AKS) engineering. Proficient writing production automation and platform tooling in Python and Go, alongside
+extensive Bash scripting. Expert in full-stack telemetry and SRE practices using Azure Monitor, Log Analytics (KQL), Prometheus, Grafana,
+and distributed tracing with OpenTelemetry and Jaeger. Demonstrated authority in Infrastructure as Code using Terraform and Azure
+Bicep/ARM, combined with declarative GitOps delivery using Argo CD and Flux across high-traffic, highly regulated platforms (SOC 2, HIPAA,
+PCI-DSS). Known for an ingrained habit of writing things down and communicating clearly—authoring architectural decision records (ADRs),
+exhaustive incident post-mortems, and runbooks that empower engineering squads.
+CERTIFICATIONS
+Microsoft
+C E R T I F I E D
+AZURE
+DEVOPS ENGINEER
+EXPERT
+Microsoft Certified: Azure
+DevOps Engineer Expert
+Microsoft
+C E R T I F I E D
+AZURE
+FUNDAMENTALS
+Microsoft Certified: Azure
+Fundamentals
+aws
+certified
+Solutions
+Architect
+A S S O C I AT E
+AWS Certified Solutions Architect
+- Associate
+GITLAB
+CERTIFIED
+ASSOCIATE
+GitLab Certified Associate
+CERTIFIED
+MuleSoft
+Developer
+LEVEL 1
+MuleSoft Certified Developer -
+Level 1
+AZURE CLOUD ARCHITECTURE, KUBERNETES & PLATFORM ENGINEERING HIGHLIGHTS
+Azure Cloud Architecture & High-Traffic Reliability Architected resilient, fault-tolerant infrastructure on Microsoft Azure (VNets, ExpressRoute, App Gateway, Private
+Endpoints) supporting high-traffic, regulated enterprise platforms with 99.99% uptime, zero-trust security, and SOC 2 / HIPAA compliance.
+Kubernetes, Linux & GitOps (AKS & Argo CD) Scaled production Azure Kubernetes Service (AKS) fleets and bare-metal Linux environments; implemented Argo CD
+GitOps, Helm, KEDA autoscaling, and Istio service mesh, accelerating software delivery while eliminating configuration drift.
+Software Engineering & Tooling (Python & Go) Developed custom Kubernetes operators, microservices, and internal platform CLI tools in Go and Python; automated
+infrastructure lifecycles, self-service developer portals, and telemetry ingestion pipelines.
+SRE Observability, IaC & Engineering Culture Implemented end-to-end observability using Azure Monitor, Prometheus, Grafana, and OpenTelemetry; standardized modular
+Terraform/Bicep IaC, and authored 35+ Architectural Decision Records (ADRs) and comprehensive runbooks.
+CORE TECHNOLOGIES
+AZURE CLOUD INFRASTRUCTURE & ARCHITECTURE
+Microsoft Azure, Azure Virtual Networks (VNet), Subnets, NSGs, Azure Application
+Gateway, Azure Front Door, ExpressRoute, Private Endpoints, Compute (VMs,
+VMSS, Azure Functions), Azure Blob Storage, Azure Files, High Availability &
+Disaster Recovery (DR/BCP)
+KUBERNETES, CONTAINERS & LINUX
+Azure Kubernetes Service (AKS), Docker, containerd, Kubernetes Architecture,
+Helm, KEDA, Kubernetes Operators, CRDs, Calico / Azure CNI, Service Mesh
+(Istio), Linux Systems Engineering (RHEL, Ubuntu), Systemd, Kernel Tuning, eBPF
+PROGRAMMING & AUTOMATION (PYTHON & GO)
+Python (Boto3, Azure SDK, Automation Scripts, Pytest), Go / Golang (Kubernetes
+Controllers, Custom Exporters, CLI Tools), Shell Scripting (Bash, POSIX, Korn
+Shell), REST APIs, Event-Driven Architectures, JSON/YAML Tooling
+GITOPS & CI/CD PIPELINES
+Argo CD (Multi-Tenant GitOps, ApplicationSets, Declarative Sync), Flux CD, Azure
+DevOps Pipelines (YAML Multi-Stage), GitHub Actions, GitLab CI, Jenkins
+(Distributed Agents), Git Branching (GitFlow, Trunk-Based), Automated Testing
+INFRASTRUCTURE AS CODE (IAC)
+Terraform (HCL, Enterprise Modules, Remote State Locking with Azure Blob), Azure
+Bicep, Azure Resource Manager (ARM), Pulumi, Configuration Management
+(Ansible, Chef, Puppet), Automated Drift Detection, Self-Service Infrastructure
+SRE, OBSERVABILITY & DISTRIBUTED TRACING
+Site Reliability Engineering (SRE), SLIs, SLOs, Error Budgets, Azure Monitor, Log
+Analytics (KQL), Application Insights, Prometheus, Grafana, OpenTelemetry (OTel),
+Jaeger, Alertmanager, 24/7 On-Call, Chaos Engineering
+SECURITY, GOVERNANCE & COMPLIANCE
+Microsoft Entra ID (Azure AD), Managed Identities, Azure RBAC, Azure Key Vault,
+DevSecOps, Vulnerability Scanning (Trivy, Snyk, SonarQube), Policy-as-Code (OPA
+/ Azure Policy), SOC 2 Type II, HIPAA, PCI-DSS, Zero-Trust
+TECHNICAL DOCUMENTATION & MENTORSHIP
+Architectural Decision Records (ADRs), Post-Mortem Root-Cause Analyses (RCAs),
+Production Runbooks, Standard Operating Procedures (SOPs), Engineering Wikis
+(Confluence), Technical Workshops, Agile / Scrum Methodologies
+PROFESSIONAL EXPERIENCE
+Lead Azure DevOps Engineer | AT&T Services Inc., Dallas, TX
+08/2023 - Present
+Client: AT&T Enterprise Cloud Platforms & Core Services
+Skills Used: Microsoft Azure, Azure Kubernetes Service (AKS), Go & Python, Argo CD & GitOps, Terraform & Bicep, Azure Monitor & OpenTelemetry, Linux, Entra ID & Security
+Own the end-to-end reliability, infrastructure automation, and platform architecture for high-traffic enterprise systems on Microsoft Azure, sustaining 99.99% service availability
+across mission-critical customer-facing workloads.
+To eliminate deployment bottlenecks across 20+ engineering teams, spearheaded a declarative GitOps model using Argo CD and Helm, syncing application state directly from
+Git and slashing release turnaround times by 65%.
+Managed multi-cluster production Azure Kubernetes Service (AKS) environments running 250+ microservices, tuning Linux kernel parameters (sysctl, cgroups v2, containerd)
+and network policies (Calico) to handle sudden 4x traffic spikes smoothly.
+Developed internal platform CLIs and Kubernetes controllers in Go and Python, automating ephemeral environment provisioning, certificate rotation, and Azure resource
+health checks.
+Established full-stack observability with OpenTelemetry, Azure Monitor, Prometheus, Grafana, and Jaeger, standardizing distributed trace propagation and KQL log queries to
+proactively catch edge-case latency spikes.
+Using Terraform and Azure Bicep, codified the entire cloud footprint—including VNets, Application Gateways, and Azure Key Vault—with remote state locking and automated
+drift reconciliation.
+Championed engineering documentation culture by authoring 35+ Architectural Decision Records (ADRs), post-mortem root-cause analyses (RCAs), and comprehensive on-
+call runbooks that reduced mean time to resolution (MTTR) by 45%.
+Senior Azure Platform & Kubernetes Engineer | GlobalLogic
+03/2023 - 08/2023
+Client: Enterprise Cloud & Digital Services
+Skills Used: Azure Cloud, AKS & Docker, Python Automation, Azure DevOps Pipelines, Prometheus & Grafana, Linux, Terraform
+Accelerated cloud release cycles by designing automated Azure DevOps CI/CD pipelines with integrated static code analysis, vulnerability scanning, and automated rollback
+gates.
+Diagnosed deep Linux networking and storage I/O bottlenecks across containerized microservices, leveraging eBPF tracing and Prometheus metrics to restore predictable
+p99 response times.
+Partnered closely with developers to standardize Terraform modules for Azure resources, writing onboarding guides and operational SOPs that empowered teams to self-serve
+infrastructure safely.
+Senior DevOps & Site Reliability Engineer II | Akamai Technologies
+12/2021 - 03/2023
+Client: Global Edge Delivery & Cloud Infrastructure
+Skills Used: Cloud Infrastructure, Linux Systems Engineering, Go & Python, Distributed Tracing, Terraform & Ansible, SRE Observability
+Maintained 99.999% platform availability across high-throughput distributed edge systems processing billions of daily web requests under tight operational latency budgets.
+Authored Python and Bash automation suites to streamline host patching, configuration compliance, and certificate lifecycle management across thousands of Linux servers.
+Refined incident management workflows by defining SLIs, SLOs, and error budgets, participating in 24/7 Tier-3 on-call rotations and writing blameless post-mortem reviews.
+Senior SRE / Kubernetes Automation Engineer | Turvo India Pvt Ltd
+04/2020 - 12/2021
+Client: Real-time Collaborative Cloud Logistics Platform
+Skills Used: Kubernetes & Docker, Helm & GitOps, Python & Shell, Prometheus & Grafana, Terraform, Linux
+Scaled multi-tenant Kubernetes clusters to support real-time logistics tracking microservices, configuring KEDA autoscaling and Calico network policies to withstand volatile
+data ingress loads.
+Built declarative CI/CD delivery pipelines with automated testing, container security scanning (Trivy), and canary deployments to minimize defect escape into staging and
+production.
+Created Grafana telemetry dashboards and custom Alertmanager routing, documenting step-by-step incident runbooks that streamlined Tier-1 triage.
+Senior DevOps & Cloud Infrastructure Engineer | HCL Technologies
+02/2019 - 04/2020
+Client: Mercedes-Benz R&D
+Skills Used: CloudFormation & Terraform, Linux (RHEL), Jenkins CI/CD, Python & Bash, CloudWatch, Security & IAM
+Codified multi-tier cloud environments using Terraform and CloudFormation to support connected vehicle telematics APIs in compliance with strict automotive security
+standards.
+Automated routine operational tasks, log rotation, and server patch management across Red Hat Enterprise Linux (RHEL) hosts using Python and Bash scripts.
+Configured CloudWatch metric alarms and centralized log forwarding, authoring operational procedures that cut mean time to resolution by 30%.
+DevOps & Systems Automation Engineer | Mphasis Ltd
+08/2016 - 12/2018
+Client: HPE (Hewlett Packard Enterprise)
+Skills Used: Cloud Infrastructure, Linux Administration, Jenkins CI/CD, Ansible & Chef, Maven & Git, Shell Scripting
+Supported enterprise Java middleware and web platforms on cloud infrastructure, utilizing Jenkins and Ansible to automate application builds, artifact publishing, and
+deployments.
+Investigated and resolved complex Linux operating system, storage, and networking incidents, maintaining detailed troubleshooting runbooks for the operations team.
+Reduced deployment lead time by 50% through the rollout of standardized Maven build scripts, Git version control workflows, and automated release gates.
+DevOps Specialist | Calin Info Systems, Hyderabad
+05/2013 - 07/2016
+Client: Spocto, Monsanto (Projects: Whiz SMS, Spocto)
+Skills Used: Cloud Infrastructure, Chef Automation, Linux (CentOS/RHEL), Jenkins, Shell Scripting, Apache Tomcat, Monitoring & Backup
+Designed and operated cloud infrastructure for the Whiz SMS telephony messaging platform and Spocto financial analytics engine—configuring VPCs, subnets, ELBs, Route
+53, and Linux instances.
+Safeguarded business continuity and disaster recovery (DR/BCP) by scripting automated EC2 AMI creation, EBS snapshots, S3 storage backups, and monthly cron-driven log
+archiving.
+Bootstrapped newly launched Linux nodes with Chef workstations, clients, and custom cookbooks, automating base OS configurations and web server environments.
+Administered Jenkins master-slave build infrastructure, authored Ant and Maven build scripts, and enforced least-privilege IAM security access policies.
+Monitored infrastructure health using CloudWatch metrics and SNS alerts, collaborating with application developers to analyze and eliminate performance bottlenecks.
+EDUCATION
+B.Tech (2009-2013) in Information Technology
+Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada

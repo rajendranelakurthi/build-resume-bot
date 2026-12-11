@@ -1,0 +1,268 @@
+{
+  "person_id": "rajendra-prasad-n",
+  "full_name": "Rajendra P N",
+  "headline": "Lead Azure DevOps Engineer | AI | K8s",
+  "location": "Dallas, TX",
+  "email": "rajendran.scm@gmail.com",
+  "page_title": "Rajendra P N | Azure DevOps and DataOps",
+  "summary_html": "<strong>Lead Azure DevOps Engineer with 10+ years of experience automating Azure application, database, and platform releases.</strong> Supports Azure Data Factory (ADF) pipelines for enterprise ETL, builds reusable Azure DevOps CI/CD pipelines, integrates code scanning and release gates, and uses Prometheus and Grafana to monitor application reliability. Hands-on Microsoft Fabric platform integration, Azure CLI automation, and production incident investigation. Partners with data engineering teams on version-controlled database deployments, release validation, and recovery.",
+  "achievements_title": "DataOps and Release Engineering Highlights",
+  "contact_lines_html": [
+    "rajendran.scm@gmail.com",
+    "+1 (469) 926-4201",
+    "Dallas, TX",
+    "<a href=\"https://www.linkedin.com/in/rajendranelakurthi\">linkedin.com/in/rajendranelakurthi</a>",
+    "<a href=\"https://rajendranelakurthi.github.io\">rajendranelakurthi.github.io</a>"
+  ],
+  "certification_badges_image": "file:///Users/rajendra/Documents/1Resume/ai_resume/plugins/resume-creator-plugin/assets/static/rajendra-certifications.svg",
+  "certification_badges_alt": "Rajendra P N certification badges",
+  "skills": [
+    "Azure Data Factory",
+    "Azure DevOps",
+    "Microsoft Fabric",
+    "Azure CLI",
+    "REST APIs",
+    "Prometheus",
+    "Grafana",
+    "SonarQube",
+    "Liquibase",
+    "Terraform",
+    "PowerShell",
+    "Python",
+    "AKS"
+  ],
+  "skill_sections": [
+    {
+      "title": "Data Platform and Automation",
+      "content": "Azure Data Factory (ADF), ETL, datasets, linked services, Microsoft Fabric, Liquibase, SQL, Apache Airflow, Azure CLI, REST APIs, PowerShell, Python, Terraform, Bicep"
+    },
+    {
+      "title": "Azure DevOps and Package Management",
+      "content": "Azure Pipelines, YAML templates, third-party CI/CD integrations, build dependencies, versioned release artifacts, environment approvals, Azure Container Registry"
+    },
+    {
+      "title": "Monitoring and Troubleshooting",
+      "content": "Prometheus, Grafana, Azure Monitor, Log Analytics, production incident response, root cause analysis, rollout verification, recovery runbooks"
+    },
+    {
+      "title": "Pipeline Security and Compliance",
+      "content": "SonarQube, code scanning, container image scanning, branch protection, workload identity, Azure Key Vault, role-based access control"
+    }
+  ],
+  "achievements": [
+    {
+      "tag": "Secure CI/CD",
+      "text": "Integrated third-party tooling with CI/CD workflows, including SonarQube code scanning, Liquibase change validation, and container image scanning. Used review gates, Key Vault, and least-privilege access to support pipeline security assessments and automated compliance checks."
+    },
+    {
+      "tag": "Production reliability",
+      "text": "Built Prometheus alerts and Grafana dashboards for application latency, workload health, deployment status, and capacity. Performed root cause analysis on deployment bottlenecks and documented corrective actions."
+    },
+    {
+      "tag": "Data platform delivery",
+      "text": "Automated Liquibase database releases using versioned changes, pre-deployment validation, environment approvals, and post-release smoke tests."
+    }
+  ],
+  "experience": [
+    {
+      "title": "Lead Azure DevOps Engineer",
+      "company": "AT&T Services Inc.",
+      "impact": [
+        "Supported enterprise extract, transform, and load (ETL) workflows in Azure Data Factory (ADF), working with pipeline parameters, datasets, and linked services.",
+        "Built reusable GitHub Actions and Azure DevOps workflows for application builds and Liquibase deployments, using pull request checks, environment approvals, and versioned release artifacts.",
+        "Supported Azure Data Factory pipeline deployments through Azure DevOps, validating environment configuration and checking pipeline runs after release.",
+        "Built Azure Monitor, Log Analytics, Prometheus, and Grafana dashboards and alerts for node health, pod restarts, deployment status, application latency, and capacity.",
+        "Developed Python, Bash, and PowerShell automation for pre-deployment checks, database connectivity validation, deployment summaries, and post-release smoke tests.",
+        "Troubleshot failed database migrations, permissions, and pipeline failures using deployment logs and Azure Monitor. Coordinated recovery with application owners and preserved release evidence.",
+        "Owned CI/CD delivery for SaaS application and database releases, coordinating development, QA, and data engineering requirements, dependencies, release windows, and production verification.",
+        "Provided senior production escalation support for scheduling, image-pull, crash-loop, storage, networking, and resource-pressure incidents; documented root causes, recovery steps, and corrective actions.",
+        "Delivered FastAPI and REST microservices through Azure DevOps, Azure Container Registry, and Helm, configuring health probes, environment settings, ingress routing, and controlled rollouts.",
+        "Secured workloads with image vulnerability scanning, hardened containers, network policies, Key Vault secrets, and TLS lifecycle management; coordinated remediation and certificate/connectivity troubleshooting.",
+        "Managed Liquibase changelogs and ordered changesets in Git, validating syntax and reviewing generated SQL before promoting schema changes through development, QA, and production.",
+        "Separated environment configuration from version-controlled SQL migration logic when deploying database schemas, tables, views, and grants."
+      ],
+      "date_range": "08/2023 - Present",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure Data Factory (ADF)",
+        "Azure DevOps",
+        "Liquibase",
+        "Prometheus",
+        "Grafana",
+        "Azure Monitor",
+        "Key Vault",
+        "AKS"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "GlobalLogic",
+      "impact": [
+        "Integrated image validation, security checks, and release approvals into deployment pipelines.",
+        "Standardized reusable delivery workflows for image builds, automated tests, and artifact publication.",
+        "Engineered Kubernetes deployment patterns with Helm and version-controlled application manifests.",
+        "Configured Kubernetes services and diagnosed service-connectivity failures with application teams.",
+        "Managed ConfigMaps and secrets to separate runtime configuration from application images.",
+        "Maintained Linux and Windows build agents for repeatable pipeline execution.",
+        "Validated staged rollouts with workload health checks and documented recovery steps and engineering handoffs.",
+        "Administered namespaces and resource settings to align workloads with environment requirements.",
+        "Investigated pod scheduling and container startup failures using workload events and health signals."
+      ],
+      "date_range": "03/2023 - 08/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Kubernetes",
+        "Docker",
+        "Helm",
+        "Git",
+        "Linux",
+        "CI/CD"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer II",
+      "company": "Akamai Technologies",
+      "impact": [
+        "Correlated Azure Monitor, Log Analytics, and pipeline telemetry; maintained release runbooks and post-deployment checks.",
+        "Deployed containerized services with Helm and Argo CD using version-controlled delivery workflows.",
+        "Provisioned Azure and AKS infrastructure with Terraform and ARM templates.",
+        "Managed Kubernetes workload configuration and node-pool capacity across engineering environments.",
+        "Supported secure application connectivity and investigated pod and network failures.",
+        "Reviewed AKS version compatibility and deployment manifests before planned upgrades.",
+        "Validated health probes, resource capacity, and maintenance requirements for release readiness.",
+        "Supported GPU-enabled AKS applications by checking workload placement and resource allocation.",
+        "Built Python and PowerShell automation for environment validation and recurring administration."
+      ],
+      "date_range": "12/2021 - 03/2023",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "AKS",
+        "Terraform",
+        "Helm",
+        "Argo CD",
+        "GPU Nodes",
+        "Python",
+        "Azure Monitor"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer / Senior SRE",
+      "company": "Turvo India Pvt Ltd",
+      "impact": [
+        "Integrated SonarQube checks and controlled artifact promotion into release workflows.",
+        "Used Prometheus and Grafana for troubleshooting; automated support and recovery procedures with Ansible and Python.",
+        "Developed Python FastAPI integrations connecting Jenkins, Jira, and JFrog workflows.",
+        "Automated project onboarding and release coordination through platform APIs.",
+        "Aligned application secrets, health checks, and service dependencies for reliable releases.",
+        "Standardized infrastructure provisioning and application deployment patterns across environments.",
+        "Built reusable Terraform modules for Azure networking and AKS infrastructure.",
+        "Packaged Kubernetes microservices with Helm and environment-specific configuration.",
+        "Administered CloudBees Jenkins, JFrog Artifactory, and Xray delivery tooling."
+      ],
+      "date_range": "04/2020 - 12/2021",
+      "project": "",
+      "client": "",
+      "skills_used": [
+        "Azure",
+        "AKS",
+        "Terraform",
+        "Python",
+        "FastAPI",
+        "Jenkins",
+        "JFrog",
+        "Prometheus",
+        "Grafana"
+      ]
+    },
+    {
+      "title": "Senior DevOps Engineer",
+      "company": "HCL Technologies",
+      "impact": [
+        "Built Jenkins and Maven pipelines for REST microservices across engineering environments.",
+        "Automated Azure virtual machine provisioning with ARM templates.",
+        "Packaged Kubernetes services with Helm for repeatable application deployment.",
+        "Integrated Key Vault and secure database connectivity into application environments.",
+        "Managed environment configuration and documented operational support procedures.",
+        "Coordinated release promotion through testing, security validation, UAT, and production.",
+        "Configured Azure networking and Linux environments with Ansible and PowerShell.",
+        "Troubleshot certificates, credentials, and application connectivity with engineering teams.",
+        "Investigated failures with ELK, Azure Monitor, and Log Analytics and coordinated verified service recovery."
+      ],
+      "date_range": "02/2019 - 04/2020",
+      "project": "",
+      "client": "Mercedes-Benz Research & Development India",
+      "skills_used": [
+        "Azure",
+        "Jenkins",
+        "ARM templates",
+        "Ansible",
+        "Helm",
+        "Key Vault"
+      ]
+    },
+    {
+      "title": "DevOps Engineer",
+      "company": "Mphasis Ltd",
+      "impact": [
+        "Created repeatable deployment pipelines for API components.",
+        "Coordinated database and UI component delivery through controlled release workflows.",
+        "Automated Azure infrastructure provisioning using Terraform and ARM templates.",
+        "Developed Python scripts for deployment preparation and operational diagnostics.",
+        "Maintained Git branching practices for consistent code promotion.",
+        "Applied Ansible automation to application provisioning and environment configuration.",
+        "Configured build agents and supported reliable pipeline execution.",
+        "Used PowerShell for platform administration and environment readiness checks.",
+        "Troubleshot Linux, build, configuration, and release failures with engineering teams and documented recovery steps."
+      ],
+      "date_range": "08/2016 - 12/2018",
+      "project": "",
+      "client": "HPE",
+      "skills_used": [
+        "Azure",
+        "Terraform",
+        "Ansible",
+        "Python",
+        "PowerShell",
+        "Linux"
+      ]
+    }
+  ],
+  "additional_sections": [
+    {
+      "title": "Data Platform Delivery Reference Design",
+      "entries": [
+        {
+          "title": "Proposed Fabric monitoring and package management",
+          "organization": "",
+          "date_range": "",
+          "bullets": [
+            "Surface ADF activity and run history in Microsoft Fabric for operational visibility.",
+            "Use Azure Artifacts feeds for versioned build dependencies and shared validation packages. Evaluate Azure DevOps extensions and third-party tasks for code scanning and automated compliance checks, and gate promotion on validation results."
+          ]
+        }
+      ]
+    }
+  ],
+  "education": [
+    {
+      "school": "Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada",
+      "degree": "B.Tech (2009-2013) in Information Technology",
+      "logo_image": "",
+      "logo_alt": ""
+    }
+  ],
+  "education_before_experience": false,
+  "certifications": [
+    "Microsoft Certified: Azure DevOps Engineer Expert",
+    "Microsoft Certified: Azure Fundamentals",
+    "GitLab Certified Associate",
+    "MuleSoft Certified Developer - Level 1"
+  ],
+  "notes": [
+    "Tailored Azure DevOps profile. Microsoft Fabric experience is documented in the Azure enterprise data profile. Azure Data Factory experience is listed under AT&T at user direction. Fabric-to-ADF monitoring and Azure Artifacts feeds remain reference design topics."
+  ]
+}
