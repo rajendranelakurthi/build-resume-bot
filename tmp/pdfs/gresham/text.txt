@@ -1,0 +1,166 @@
+Pages: 4
+PAGE 1: Rajendra P N
+Lead Cloud Infrastructure Engineer | AWS | Windows Server | PowerShell | Terraform
+rajendran.scm@gmail.com · +1 (469) 926-4201 · Dallas, TX · linkedin.com/in/rajendranelakurthi
+Professional Summary
+Lead cloud infrastructure engineer with 10+ years of experience in enterprise DevOps, cloud engineering, and
+production operations, including 4+ years of AWS experience. Supported Windows Server migrations from on-
+premises infrastructure to AWS, automated configuration enforcement for Windows EC2 instances, and administered
+self-hosted Windows build agents. Builds repeatable infrastructure with PowerShell, Terraform, CloudFormation, and
+Git. Coordinates high-priority incident response, release governance, and recovery across engineering teams.
+Technical Skills
+Windows infrastructure: Windows Server, Windows EC2, IIS, Windows build agents, PowerShell scripting,
+certificate management, SSL/TLS, migration cutover and failover validation.
+AWS infrastructure: EC2, VPC, subnets, routing, IAM, Route 53, CloudWatch, security groups, AWS PrivateLink,
+VPC endpoints, multi-account architecture, CloudFormation, Terraform.
+Reliability and service operations: AWS Backup, AWS Elastic Disaster Recovery, monitoring and alerting, incident
+response, root cause analysis, release risk reviews, operational runbooks, MFA, RBAC, and Git source control.
+Professional Experience
+Lead DevOps Engineer | AT&T Services Inc.
+08/2023 - Present
+Directed end-to-end release management across multiple engineering teams by aligning schedules,
+dependencies, change windows, and risk mitigation plans.
+Automated platform operations with Python, Bash, and PowerShell to reduce manual effort and accelerate
+provisioning, support, and recovery workflows.
+Coordinated incident response and production release support, minimizing downtime and accelerating service
+restoration during high-priority events.
+Implemented secure service connectivity using AWS PrivateLink, VPC endpoints, and private networking controls
+to protect sensitive application traffic.
+Authored technical documentation, deployment guides, and operational runbooks to improve knowledge transfer
+and support readiness.
+Established Git branching, approval, and artifact versioning standards and integrated DevSecOps controls into
+release workflows through secure secrets handling, Terraform validation, and pre-deployment policy checks
+across AWS environments.
+Automated provisioning of Databricks environments on AWS across isolated accounts, standardizing network
+integration, IAM controls, and environment consistency.
+Architected and maintained scalable CI/CD pipelines using AWS CodePipeline, GitHub, and reusable deployment
+workflows to automate build, test, and release execution.
+Standardized deployment pipelines for AWS and hybrid environments, improving release consistency, auditability,
+and operational reliability.
+Rajendra P N | 1 of 4
+PAGE 2: Professional Experience
+Senior DevOps Engineer | GlobalLogic
+03/2023 - 08/2023
+Deployed and administered self-hosted and auto-scaling build agents for Linux and Windows workloads to
+support high-throughput CI/CD operations.
+Configured agent pools, runner templates, and execution policies to improve build reliability and reduce manual
+pipeline support.
+Created package views, artifact feeds, and upstream repository strategies aligned to application team delivery
+requirements.
+Managed Docker image build, provisioning, and runtime administration to standardize containerized delivery
+workflows.
+Administered Kubernetes clusters and deployed applications through pods, deployments, services, and core
+platform components.
+Improved Kubernetes release processes by standardizing deployment patterns, secure runner standards,
+controlled branch protections, container image validation, and pipeline checks across environments.
+Migrated Jenkins pipelines to GitLab CI and modernized runner configuration to improve maintainability and
+pipeline reliability.
+Implemented GitLab CI best practices, including reusable templates, pipeline governance, and controlled branch-
+based execution.
+Enforced SCM best practices and coached development teams on GitLab workflows, branch governance, and
+merge standards.
+Senior DevOps Engineer II | Akamai Technologies
+12/2021 - 03/2023
+Implemented disaster recovery, backup, and observability controls using AWS Elastic Disaster Recovery, AWS
+Backup, and Amazon CloudWatch.
+Deployed and configured self-hosted runners and build agents for Linux and Windows workloads supporting
+CI/CD and release automation.
+Provisioned AWS infrastructure using CloudFormation, Terraform, and pipeline-driven infrastructure-as-code
+deployment patterns.
+Authored PowerShell and shell automation scripts and published them to shared repositories for consistent reuse
+across environments.
+Designed secure VPC networking, Route 53 DNS, security groups, load balancing, VPN connectivity, Direct
+Connect, and traffic-routing patterns for enterprise workloads.
+Configured deployment groups and environment-specific release targets to streamline controlled production
+rollouts.
+Built dashboards for CI/CD pipelines, work items, and defect tracking to improve engineering visibility and release
+governance.
+Deployed Kubernetes microservices through ArgoCD-based GitOps workflows.
+Established and maintained CI/CD pipelines with Jenkins, Git, Amazon ECR, and Kubernetes for repeatable
+application delivery.
+Implemented GitHub Actions workflows for deploying services to Kubernetes clusters across multiple
+environments.
+Rajendra P N | 2 of 4
+PAGE 3: Professional Experience
+Senior DevOps Engineer / Senior SRE | Turvo India Pvt Ltd
+04/2020 - 12/2021
+Designed and delivered a Terraform and Kubernetes solution for payment-platform deployments, enabling repeatable
+infrastructure provisioning and container orchestration.
+Implemented MFA, identity access controls, and role-based access management for users and groups across cloud
+environments.
+Created architecture and resource diagrams to support compliance reviews, security sign-offs, and controlled release
+execution.
+Designed CI/CD pipelines for application and infrastructure deployments across AWS environments.
+Authored and enforced custom policy controls aligned to internal security and governance requirements across AWS
+accounts.
+Partnered with peers to isolate product defects and participated in retrospectives with development teams and sprint
+managers to improve release quality.
+Applied platform engineering best practices to improve reliability, scalability, and operational efficiency across shared
+services.
+Standardized GitHub Actions-based CI/CD patterns to accelerate software delivery and reduce pipeline drift across
+teams.
+Senior DevOps Engineer | HCL Technologies
+02/2019 - 04/2020
+Supported migration of on-premises Windows Server workloads to AWS and validated post-migration configuration
+through structured cutover and failover testing.
+Automated fleet-level configuration enforcement for Linux and Windows EC2 instances and managed secure access
+and database connectivity in line with enterprise security standards.
+Supported enterprise applications on AWS by troubleshooting CloudWatch, Amazon RDS, load balancing, auto
+scaling, certificate management, CloudFront, and identity integrations.
+Used CloudFormation and PowerShell scripting to provision and manage cloud resources in a repeatable and
+auditable manner.
+Worked extensively with AWS infrastructure services including EC2, CloudWatch, Secrets Manager, and managed
+database platforms for enterprise workloads.
+Planned and executed migration strategies for traditional workloads to AWS using lift-and-shift and modernization
+approaches.
+Integrated on-premises identity sources with cloud access controls and strengthened security using privileged
+access, identity protection, and MFA.
+Represented the DevOps team and presented CI/CD and infrastructure automation strategies for key engineering
+initiatives, including Model Finder.
+Led platform review discussions with stakeholders in Germany to present roadmap enhancements and quarterly
+DevOps priorities.
+DevOps Engineer | Mphasis Ltd
+08/2016 - 12/2018
+Created deployment pipelines with Ansible to promote releases from development through production in a controlled,
+repeatable manner.
+Authored AWS CLI automation to update service configurations and standardize administrative operations.
+Managed variable groups and environment-specific configuration to separate deployments cleanly across stages.
+Defined and implemented branching strategies for Git repositories to improve release governance and code
+promotion.
+Rajendra P N | 3 of 4
+PAGE 4: Windows on AWS | Proposed Technical Approach
+Reference design for a regulated financial technology managed services estate.
+Windows Server engineering
+Assess the Windows Server 2016, 2019, and 2022 estate for OS lifecycle upgrades, CIS benchmark hardening,
+phased Windows patch management, and rollback readiness. Inventory DNS, DHCP, WSUS, and Active Directory
+Certificate Services (AD CS). Validate certificate renewal, PKI trust chains, and SSL/TLS bindings.
+Active Directory and IIS
+Review Active Directory forest/domain design, FSMO roles, replication, trusts, sites and services, schema,
+tombstone lifetime, and recovery. Validate Group Policy (GPO) baselines and WMI filtering with RSoP and gpresult.
+Review IIS sites, app pools, ARR, URL Rewrite, and failed request tracing. Use PerfMon, ETW, IIS request
+diagnostics, and memory dump analysis for performance triage.
+Hybrid identity and authentication
+Map on-premises Active Directory to Microsoft Entra ID (Azure AD), Entra ID Connect, federation, AD FS, and Okta.
+Validate SAML 2.0, OAuth 2.0, OIDC, Kerberos, LDAP, MFA, and RBAC flows. Compare AWS Directory Service
+options, including AWS Managed Microsoft AD and AD Connector.
+AWS fleet automation and resilience
+Design reusable PowerShell modules with remoting and structured error handling. Evaluate AWS Systems Manager
+Patch Manager, Session Manager, Run Command, State Manager, and Parameter Store. Review Transit Gateway,
+network ACLs (NACLs), AWS Organizations, service control policies (SCPs), and AWS KMS. Define EBS snapshot
+retention, cross-region copies, recovery testing, rightsizing, and Savings Plans reviews.
+Managed services operations
+For a multi-client Managed Services Platform (MSP), define ITIL incident, problem, change, and service lifecycle
+management under SLA. Plan P1/P2 response, final L3 escalation, AWS Support and vendor engagement, root
+cause reviews, Cloud CAB approvals, and L1/L2 mentoring. Plan security and monitoring agent waves across a
+target 2,000+ servers and five AWS accounts, including rollback and BAU runbooks. Triage Qualys, Tanium, and Wiz
+findings and document remediation or risk exceptions.
+Certifications
+GitLab Certified Associate
+Microsoft Certified: Azure Fundamentals
+Microsoft Certified: Azure DevOps Engineer Expert
+AWS Certified Solutions Architect - Associate
+MuleSoft Certified Developer - Level 1
+Education
+B.Tech (2009-2013) in Information Technology
+Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada
+Rajendra P N | 4 of 4
