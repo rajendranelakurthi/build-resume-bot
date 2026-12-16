@@ -1,0 +1,9 @@
+DevOps Engineer
+Implement, test, and troubleshoot CI/CD changes for on-demand and scheduled builds and deployments. Support zero-downtime releases where possible.
+Update infrastructure automation using Terraform, Helm, and GitOps. Support Kubernetes microservices and carry out scaling, performance, and cost improvements.
+Package and validate release artifacts and dependencies for air-gapped deployment. Follow approved release procedures and document handoff steps.
+Collect evidence for continuous monitoring (ConMon) and audits, and implement assigned fixes tracked in Plans of Action and Milestones (POA&Ms).
+Use observability and AIOps to investigate issues, document findings, and escalate when needed.
+Coordinate changes with engineering, QA, and product. Use approved AI developer tools for tasks such as pipeline troubleshooting, test generation, and incident summaries.
+Working knowledge of containerized applications and a cloud platform such as AWS, Azure, or Google Cloud.
+Scripting skills in Python, Bash, Go, or similar, and hands-on experience with AI developer tools.

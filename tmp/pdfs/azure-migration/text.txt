@@ -1,0 +1,88 @@
+Pages: 2
+Rajendra P N
+Lead Azure DevOps Engineer | AI | K8s
+rajendran.scm@gmail.com · +1 (469) 926-4201 · Dallas, TX · linkedin.com/in/rajendranelakurthi
+Professional Summary
+Lead Azure DevOps Engineer with 10+ years of experience in cloud infrastructure, automated deployments, and
+production operations. Provisions Microsoft Azure infrastructure using Terraform, Bicep, and ARM templates.
+Develops PowerShell scripts for environment validation, deployment automation, administration, and diagnostics.
+Technical Skills
+Microsoft Azure, Azure Virtual Machines, Azure Kubernetes Service (AKS), Azure DevOps, Azure CLI, Azure Monitor,
+Log Analytics, Key Vault, Terraform, Bicep, ARM templates, Ansible, PowerShell, Python, Git, release validation,
+backup and restore testing.
+Professional Experience
+Lead Azure DevOps Engineer | AT&T Services Inc.
+08/2023 - Present
+Provisioned AKS, system/application node pools, networking, registry, and identity integrations with Terraform and
+Bicep; administered namespaces, RBAC, workload identity, and quotas.
+Planned AKS control-plane and node-pool upgrades with API-deprecation checks, add-on compatibility testing,
+maintenance windows, surge capacity, PodDisruptionBudgets, node-image updates, and staged validation.
+Deployed Milvus and Qdrant through Helm; administered persistent storage, resource sizing, access controls,
+backup procedures, and restore validation for vector-search services.
+Delivered FastAPI and REST microservices through Azure DevOps, Azure Container Registry, and Helm,
+configuring health probes, environment settings, ingress routing, and controlled rollouts.
+Secured workloads with image vulnerability scanning, hardened containers, network policies, Key Vault secrets,
+and TLS lifecycle management; coordinated remediation and certificate/connectivity troubleshooting.
+Built Azure Monitor, Log Analytics, Prometheus, and Grafana dashboards and alerts for node health, pod restarts,
+deployment status, application latency, and capacity.
+Senior DevOps Engineer | GlobalLogic
+03/2023 - 08/2023
+Administered namespaces, services, ConfigMaps, secrets, and resource settings and diagnosed pod scheduling,
+container startup, and service-connectivity failures.
+Maintained Linux and Windows build agents and reusable delivery workflows for repeatable image builds,
+automated tests, artifact publication, and release approvals.
+Used workload health checks and staged rollouts to verify application changes before promotion and documented
+recovery steps for failed releases.
+Senior DevOps Engineer II | Akamai Technologies
+12/2021 - 03/2023
+Provisioned Azure and AKS infrastructure with Terraform and ARM templates and deployed containerized services
+using Helm and Argo CD.
+Managed Kubernetes workloads, node-pool capacity, deployment configuration, and secure application
+connectivity across engineering environments.
+Planned AKS upgrade readiness by reviewing version compatibility, deployment manifests, health probes,
+resource capacity, and maintenance requirements.
+Built Python and PowerShell automation for environment validation, deployment checks, and recurring cluster
+administration tasks.
+Professional Experience
+Senior DevOps Engineer / Senior SRE | Turvo India Pvt Ltd
+04/2020 - 12/2021
+Built reusable Terraform modules for Azure networking and AKS, standardizing infrastructure provisioning and
+application deployment patterns.
+Developed Python FastAPI integrations for Jenkins, Jira, and JFrog to automate onboarding, release
+coordination, and operational workflows.
+Used Prometheus and Grafana telemetry to troubleshoot application and platform issues and support reliable
+production releases.
+Senior DevOps Engineer | HCL Technologies
+02/2019 - 04/2020
+Automated Azure virtual machines, networking, and Linux configuration with ARM templates, Ansible, and
+PowerShell.
+Integrated Key Vault and secure database connectivity and supported certificate, credential, and application-
+connectivity troubleshooting.
+Investigated application and deployment failures with ELK, Azure Monitor, and Log Analytics and coordinated
+verified service recovery with engineering teams.
+DevOps Engineer | Mphasis Ltd
+08/2016 - 12/2018
+Automated Azure infrastructure and application provisioning with Terraform, ARM templates, and Ansible.
+Developed Python and PowerShell scripts for deployment preparation, administration, and environment
+diagnostics.
+Troubleshot Linux, build, configuration, and release failures with development and operations teams and
+documented recovery steps.
+Azure Migration | Proposed Technical Approach
+Assess, plan, and execute phased migrations of on-premises servers, applications, and workloads from VMware
+environments to Microsoft Azure. Use Azure Migrate for discovery, assessment, dependency mapping, rightsizing,
+test migration, and cutover planning.
+Evaluate Azure Site Recovery (ASR) for replication, disaster recovery, and migration activities. Validate recovery
+plans and test failover. Configure Azure Backup policies and test restores to support data protection and business
+continuity.
+Design Azure Networking with Virtual Networks (VNets), Subnets, Network Security Groups (NSGs), VPN
+Gateways, ExpressRoute, and Load Balancers. Verify routing, security rules, and workload reachability before
+cutover.
+Use PowerShell scripts to automate migration prechecks, deployment tasks, and operational validation. For Ruby
+and Rails (Ruby on Rails) applications, verify runtime and gem dependencies, database connectivity, background
+jobs, and application health.
+Certifications
+Microsoft Certified: Azure DevOps Engineer Expert · Microsoft Certified: Azure Fundamentals · GitLab Certified
+Associate · MuleSoft Certified Developer - Level 1
+Education
+B.Tech (2009-2013) in Information Technology
+Prakasam Engineering College, Jawaharlal Nehru Technological University, Kakinada
